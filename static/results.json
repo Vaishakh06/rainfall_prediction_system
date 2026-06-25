@@ -1,0 +1,6700 @@
+{
+  "best_model": "Gradient Boosting",
+  "metrics_future": {
+    "r2": 0.6434763883758723,
+    "rmse": 2.0096187182151053,
+    "mae": 0.5409190111767801,
+    "mse": 4.038567392600522
+  },
+  "model_comparison": {
+    "Random Forest": {
+      "train": {
+        "r2": 0.9586928545471242,
+        "rmse": 0.6987440301598618,
+        "mae": 0.21604989641200292,
+        "mse": 0.48824321968404577
+      },
+      "test": {
+        "r2": 0.6948021678342596,
+        "rmse": 1.9870499939439266,
+        "mae": 0.572653447512266,
+        "mse": 3.9483676784325588
+      }
+    },
+    "Gradient Boosting": {
+      "train": {
+        "r2": 0.948741181370286,
+        "rmse": 0.7783766777628217,
+        "mae": 0.3029419207730527,
+        "mse": 0.6058702524850875
+      },
+      "test": {
+        "r2": 0.6963343186400635,
+        "rmse": 1.9820560351232428,
+        "mae": 0.5824578376896609,
+        "mse": 3.9285461263684693
+      }
+    },
+    "Linear Regression": {
+      "train": {
+        "r2": 0.481914616947156,
+        "rmse": 2.4746067216942027,
+        "mae": 0.9421869368987277,
+        "mse": 6.123678427054129
+      },
+      "test": {
+        "r2": 0.504260084403118,
+        "rmse": 2.53247412095577,
+        "mae": 0.9409950488606853,
+        "mse": 6.4134251733107
+      }
+    },
+    "Decision Tree": {
+      "train": {
+        "r2": 0.9968133169692674,
+        "rmse": 0.1940773941476054,
+        "mae": 0.05395803108850319,
+        "mse": 0.03766603491912498
+      },
+      "test": {
+        "r2": 0.49698998055218724,
+        "rmse": 2.5509760999317703,
+        "mae": 0.7043923300310375,
+        "mse": 6.507479062423105
+      }
+    },
+    "KNN": {
+      "train": {
+        "r2": 0.705063185088632,
+        "rmse": 1.8671104576496624,
+        "mae": 0.5106358286574517,
+        "mse": 3.4861014610647323
+      },
+      "test": {
+        "r2": 0.5326053952610417,
+        "rmse": 2.459007873217966,
+        "mae": 0.6726073059360731,
+        "mse": 6.046719720547945
+      }
+    },
+    "XGBoost": {
+      "train": {
+        "r2": 0.9416412538591702,
+        "rmse": 0.8305360626244143,
+        "mae": 0.313846936733632,
+        "mse": 0.6897901513196649
+      },
+      "test": {
+        "r2": 0.6740417491390815,
+        "rmse": 2.053520587098249,
+        "mae": 0.5931464614869043,
+        "mse": 4.216946801636336
+      }
+    },
+    "LightGBM": {
+      "train": {
+        "r2": 0.8384330519801949,
+        "rmse": 1.3819164262223744,
+        "mae": 0.44926672529665784,
+        "mse": 1.9096930090632194
+      },
+      "test": {
+        "r2": 0.6702450449484798,
+        "rmse": 2.065445485579402,
+        "mae": 0.5972425151690856,
+        "mse": 4.2660650539003315
+      }
+    }
+  },
+  "pca_top5": [
+    0.39672947179839396,
+    0.27453348653910703,
+    0.11822571078546304,
+    0.11624734922517795,
+    0.06418453376715447
+  ],
+  "future_predictions": [
+    {
+      "year": 2022,
+      "doy": 1,
+      "actual": 0.0,
+      "predicted": 0.36831334942509025
+    },
+    {
+      "year": 2022,
+      "doy": 2,
+      "actual": 0.0,
+      "predicted": 0.04180925968830811
+    },
+    {
+      "year": 2022,
+      "doy": 3,
+      "actual": 0.0,
+      "predicted": 0.0431742171319053
+    },
+    {
+      "year": 2022,
+      "doy": 4,
+      "actual": 0.0,
+      "predicted": 0.04180925968830811
+    },
+    {
+      "year": 2022,
+      "doy": 5,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 6,
+      "actual": 0.0,
+      "predicted": 0.03953541352141163
+    },
+    {
+      "year": 2022,
+      "doy": 7,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 8,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 9,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 10,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 11,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 12,
+      "actual": 0.05,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 13,
+      "actual": 3.22,
+      "predicted": 0.2731270963654166
+    },
+    {
+      "year": 2022,
+      "doy": 14,
+      "actual": 0.34,
+      "predicted": 2.190857710136974
+    },
+    {
+      "year": 2022,
+      "doy": 15,
+      "actual": 1.3,
+      "predicted": 1.9717906273796557
+    },
+    {
+      "year": 2022,
+      "doy": 16,
+      "actual": 9.37,
+      "predicted": 6.896548458396894
+    },
+    {
+      "year": 2022,
+      "doy": 17,
+      "actual": 15.45,
+      "predicted": 9.822182638252768
+    },
+    {
+      "year": 2022,
+      "doy": 18,
+      "actual": 2.75,
+      "predicted": 3.045133219198663
+    },
+    {
+      "year": 2022,
+      "doy": 19,
+      "actual": 1.68,
+      "predicted": 2.3408415787913808
+    },
+    {
+      "year": 2022,
+      "doy": 20,
+      "actual": 0.44,
+      "predicted": 1.714263148884991
+    },
+    {
+      "year": 2022,
+      "doy": 21,
+      "actual": 13.5,
+      "predicted": 9.400599888276792
+    },
+    {
+      "year": 2022,
+      "doy": 22,
+      "actual": 14.22,
+      "predicted": 15.343873484824579
+    },
+    {
+      "year": 2022,
+      "doy": 23,
+      "actual": 3.57,
+      "predicted": 7.549753535367763
+    },
+    {
+      "year": 2022,
+      "doy": 24,
+      "actual": 1.06,
+      "predicted": 1.4321573468462243
+    },
+    {
+      "year": 2022,
+      "doy": 25,
+      "actual": 2.98,
+      "predicted": 5.745961779531963
+    },
+    {
+      "year": 2022,
+      "doy": 26,
+      "actual": 0.0,
+      "predicted": 2.5103298664643354
+    },
+    {
+      "year": 2022,
+      "doy": 27,
+      "actual": 0.76,
+      "predicted": 2.0430966956244667
+    },
+    {
+      "year": 2022,
+      "doy": 28,
+      "actual": 2.35,
+      "predicted": 3.237955159275968
+    },
+    {
+      "year": 2022,
+      "doy": 29,
+      "actual": 25.19,
+      "predicted": 16.308028996158203
+    },
+    {
+      "year": 2022,
+      "doy": 30,
+      "actual": 10.17,
+      "predicted": 16.920753592352334
+    },
+    {
+      "year": 2022,
+      "doy": 31,
+      "actual": 28.22,
+      "predicted": 19.27686978670145
+    },
+    {
+      "year": 2022,
+      "doy": 32,
+      "actual": 35.49,
+      "predicted": 19.11730158892213
+    },
+    {
+      "year": 2022,
+      "doy": 33,
+      "actual": 19.33,
+      "predicted": 23.433851316637334
+    },
+    {
+      "year": 2022,
+      "doy": 34,
+      "actual": 1.2,
+      "predicted": 0.28816263503227196
+    },
+    {
+      "year": 2022,
+      "doy": 35,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 36,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 37,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 38,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 39,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 40,
+      "actual": 0.0,
+      "predicted": 1.7272231830338716
+    },
+    {
+      "year": 2022,
+      "doy": 41,
+      "actual": 0.0,
+      "predicted": 0.06411256602352212
+    },
+    {
+      "year": 2022,
+      "doy": 42,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 43,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 44,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 45,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 46,
+      "actual": 0.0,
+      "predicted": 0.8720233678153214
+    },
+    {
+      "year": 2022,
+      "doy": 47,
+      "actual": 0.0,
+      "predicted": 0.1174310750089574
+    },
+    {
+      "year": 2022,
+      "doy": 48,
+      "actual": 0.0,
+      "predicted": 0.08960647275379756
+    },
+    {
+      "year": 2022,
+      "doy": 49,
+      "actual": 0.0,
+      "predicted": 0.08960647275379756
+    },
+    {
+      "year": 2022,
+      "doy": 50,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 51,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 52,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 53,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 54,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 55,
+      "actual": 0.69,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 56,
+      "actual": 0.0,
+      "predicted": 0.061968749104515726
+    },
+    {
+      "year": 2022,
+      "doy": 57,
+      "actual": 0.0,
+      "predicted": 0.44609755234953946
+    },
+    {
+      "year": 2022,
+      "doy": 58,
+      "actual": 0.0,
+      "predicted": 0.2828246887097394
+    },
+    {
+      "year": 2022,
+      "doy": 59,
+      "actual": 0.0,
+      "predicted": 0.3497201256980295
+    },
+    {
+      "year": 2022,
+      "doy": 60,
+      "actual": 0.0,
+      "predicted": 0.2976411178984105
+    },
+    {
+      "year": 2022,
+      "doy": 61,
+      "actual": 0.0,
+      "predicted": 0.16320787781235319
+    },
+    {
+      "year": 2022,
+      "doy": 62,
+      "actual": 0.0,
+      "predicted": 0.16889183006672315
+    },
+    {
+      "year": 2022,
+      "doy": 63,
+      "actual": 0.0,
+      "predicted": 0.28952942146275834
+    },
+    {
+      "year": 2022,
+      "doy": 64,
+      "actual": 0.0,
+      "predicted": 0.46710957251202473
+    },
+    {
+      "year": 2022,
+      "doy": 65,
+      "actual": 0.0,
+      "predicted": 0.2919506274122437
+    },
+    {
+      "year": 2022,
+      "doy": 66,
+      "actual": 0.0,
+      "predicted": 0.32998455084655437
+    },
+    {
+      "year": 2022,
+      "doy": 67,
+      "actual": 0.0,
+      "predicted": 0.025972538515669583
+    },
+    {
+      "year": 2022,
+      "doy": 68,
+      "actual": 0.13,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 69,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 70,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 71,
+      "actual": 0.0,
+      "predicted": 0.002084728845816636
+    },
+    {
+      "year": 2022,
+      "doy": 72,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 73,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 74,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 75,
+      "actual": 0.0,
+      "predicted": 0.02469800130974749
+    },
+    {
+      "year": 2022,
+      "doy": 76,
+      "actual": 0.0,
+      "predicted": 0.43685396006306526
+    },
+    {
+      "year": 2022,
+      "doy": 77,
+      "actual": 0.0,
+      "predicted": 0.0006139278770182262
+    },
+    {
+      "year": 2022,
+      "doy": 78,
+      "actual": 0.0,
+      "predicted": 0.4825058734055942
+    },
+    {
+      "year": 2022,
+      "doy": 79,
+      "actual": 0.0,
+      "predicted": 0.052235158327958185
+    },
+    {
+      "year": 2022,
+      "doy": 80,
+      "actual": 0.0,
+      "predicted": 0.07634589773335249
+    },
+    {
+      "year": 2022,
+      "doy": 81,
+      "actual": 0.0,
+      "predicted": 0.02469800130974749
+    },
+    {
+      "year": 2022,
+      "doy": 82,
+      "actual": 0.0,
+      "predicted": 0.06342934394056507
+    },
+    {
+      "year": 2022,
+      "doy": 83,
+      "actual": 0.13,
+      "predicted": 0.2561688611480473
+    },
+    {
+      "year": 2022,
+      "doy": 84,
+      "actual": 0.01,
+      "predicted": 0.44960837856676034
+    },
+    {
+      "year": 2022,
+      "doy": 85,
+      "actual": 0.0,
+      "predicted": 0.07494929337301032
+    },
+    {
+      "year": 2022,
+      "doy": 86,
+      "actual": 0.0,
+      "predicted": 0.00027037234923457025
+    },
+    {
+      "year": 2022,
+      "doy": 87,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 88,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 89,
+      "actual": 0.0,
+      "predicted": 0.02943957366891782
+    },
+    {
+      "year": 2022,
+      "doy": 90,
+      "actual": 0.0,
+      "predicted": 0.18887633372187074
+    },
+    {
+      "year": 2022,
+      "doy": 91,
+      "actual": 0.0,
+      "predicted": 0.0035494564550289684
+    },
+    {
+      "year": 2022,
+      "doy": 92,
+      "actual": 0.0,
+      "predicted": 0.008820744650403998
+    },
+    {
+      "year": 2022,
+      "doy": 93,
+      "actual": 0.0,
+      "predicted": 0.0035494564550289684
+    },
+    {
+      "year": 2022,
+      "doy": 94,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 95,
+      "actual": 0.0,
+      "predicted": 0.003980995895679763
+    },
+    {
+      "year": 2022,
+      "doy": 96,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 97,
+      "actual": 0.0,
+      "predicted": 0.003980995895679763
+    },
+    {
+      "year": 2022,
+      "doy": 98,
+      "actual": 0.0,
+      "predicted": 0.003980995895679763
+    },
+    {
+      "year": 2022,
+      "doy": 99,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 100,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 101,
+      "actual": 0.0,
+      "predicted": 0.07365033230316
+    },
+    {
+      "year": 2022,
+      "doy": 102,
+      "actual": 0.0,
+      "predicted": 0.0578051951046481
+    },
+    {
+      "year": 2022,
+      "doy": 103,
+      "actual": 0.0,
+      "predicted": 0.27411305742914965
+    },
+    {
+      "year": 2022,
+      "doy": 104,
+      "actual": 0.0,
+      "predicted": 0.046196678799524105
+    },
+    {
+      "year": 2022,
+      "doy": 105,
+      "actual": 0.0,
+      "predicted": 0.045813613457460545
+    },
+    {
+      "year": 2022,
+      "doy": 106,
+      "actual": 0.02,
+      "predicted": 0.045813613457460545
+    },
+    {
+      "year": 2022,
+      "doy": 107,
+      "actual": 0.11,
+      "predicted": 0.045813613457460545
+    },
+    {
+      "year": 2022,
+      "doy": 108,
+      "actual": 0.0,
+      "predicted": 0.07541315847760488
+    },
+    {
+      "year": 2022,
+      "doy": 109,
+      "actual": 0.0,
+      "predicted": 0.0578051951046481
+    },
+    {
+      "year": 2022,
+      "doy": 110,
+      "actual": 0.0,
+      "predicted": 0.006384915937854856
+    },
+    {
+      "year": 2022,
+      "doy": 111,
+      "actual": 0.0,
+      "predicted": 0.006384915937854856
+    },
+    {
+      "year": 2022,
+      "doy": 112,
+      "actual": 0.0,
+      "predicted": 0.006384915937854856
+    },
+    {
+      "year": 2022,
+      "doy": 113,
+      "actual": 0.0,
+      "predicted": 0.09392878303473798
+    },
+    {
+      "year": 2022,
+      "doy": 114,
+      "actual": 0.43,
+      "predicted": 0.4409302591201348
+    },
+    {
+      "year": 2022,
+      "doy": 115,
+      "actual": 0.46,
+      "predicted": 0.6658479870142437
+    },
+    {
+      "year": 2022,
+      "doy": 116,
+      "actual": 0.12,
+      "predicted": 0.49620755613886636
+    },
+    {
+      "year": 2022,
+      "doy": 117,
+      "actual": 0.0,
+      "predicted": 0.21303781055660026
+    },
+    {
+      "year": 2022,
+      "doy": 118,
+      "actual": 0.0,
+      "predicted": 0.06878865617248929
+    },
+    {
+      "year": 2022,
+      "doy": 119,
+      "actual": 0.0,
+      "predicted": 0.04825545424882257
+    },
+    {
+      "year": 2022,
+      "doy": 120,
+      "actual": 0.0,
+      "predicted": 0.31206135553792286
+    },
+    {
+      "year": 2022,
+      "doy": 121,
+      "actual": 0.0,
+      "predicted": 0.5452300214607436
+    },
+    {
+      "year": 2022,
+      "doy": 122,
+      "actual": 0.0,
+      "predicted": 0.08561568547253488
+    },
+    {
+      "year": 2022,
+      "doy": 123,
+      "actual": 0.0,
+      "predicted": 0.28469098972945983
+    },
+    {
+      "year": 2022,
+      "doy": 124,
+      "actual": 0.0,
+      "predicted": 0.4749686388655825
+    },
+    {
+      "year": 2022,
+      "doy": 125,
+      "actual": 0.0,
+      "predicted": 0.016294849127313986
+    },
+    {
+      "year": 2022,
+      "doy": 126,
+      "actual": 0.0,
+      "predicted": 0.009053954181357132
+    },
+    {
+      "year": 2022,
+      "doy": 127,
+      "actual": 0.0,
+      "predicted": 0.01108420517593777
+    },
+    {
+      "year": 2022,
+      "doy": 128,
+      "actual": 0.0,
+      "predicted": 0.009053954181357132
+    },
+    {
+      "year": 2022,
+      "doy": 129,
+      "actual": 0.0,
+      "predicted": 0.7627497940002548
+    },
+    {
+      "year": 2022,
+      "doy": 130,
+      "actual": 0.0,
+      "predicted": 0.012090214637388215
+    },
+    {
+      "year": 2022,
+      "doy": 131,
+      "actual": 0.0,
+      "predicted": 0.016294849127313986
+    },
+    {
+      "year": 2022,
+      "doy": 132,
+      "actual": 0.0,
+      "predicted": 0.0043602234821929625
+    },
+    {
+      "year": 2022,
+      "doy": 133,
+      "actual": 0.0,
+      "predicted": 0.0013239630261618887
+    },
+    {
+      "year": 2022,
+      "doy": 134,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 135,
+      "actual": 0.0,
+      "predicted": 0.06515623791072704
+    },
+    {
+      "year": 2022,
+      "doy": 136,
+      "actual": 0.0,
+      "predicted": 0.06891506543454859
+    },
+    {
+      "year": 2022,
+      "doy": 137,
+      "actual": 0.0,
+      "predicted": 0.008418839916558661
+    },
+    {
+      "year": 2022,
+      "doy": 138,
+      "actual": 0.01,
+      "predicted": 0.27966859730824956
+    },
+    {
+      "year": 2022,
+      "doy": 139,
+      "actual": 0.0,
+      "predicted": 0.3582856172579125
+    },
+    {
+      "year": 2022,
+      "doy": 140,
+      "actual": 0.0,
+      "predicted": 0.06019007989394359
+    },
+    {
+      "year": 2022,
+      "doy": 141,
+      "actual": 0.0,
+      "predicted": 0.008418839916558661
+    },
+    {
+      "year": 2022,
+      "doy": 142,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 143,
+      "actual": 0.0,
+      "predicted": 0.06388024414591632
+    },
+    {
+      "year": 2022,
+      "doy": 144,
+      "actual": 0.0,
+      "predicted": 0.05322161226560607
+    },
+    {
+      "year": 2022,
+      "doy": 145,
+      "actual": 0.0,
+      "predicted": 0.13167420744443606
+    },
+    {
+      "year": 2022,
+      "doy": 146,
+      "actual": 0.0,
+      "predicted": 0.05322161226560607
+    },
+    {
+      "year": 2022,
+      "doy": 147,
+      "actual": 0.0,
+      "predicted": 0.05698043978942761
+    },
+    {
+      "year": 2022,
+      "doy": 148,
+      "actual": 0.0,
+      "predicted": 0.05322161226560607
+    },
+    {
+      "year": 2022,
+      "doy": 149,
+      "actual": 0.0,
+      "predicted": 0.42115099066178785
+    },
+    {
+      "year": 2022,
+      "doy": 150,
+      "actual": 0.0,
+      "predicted": 0.16900980021760617
+    },
+    {
+      "year": 2022,
+      "doy": 151,
+      "actual": 0.06,
+      "predicted": 1.8896152138253055
+    },
+    {
+      "year": 2022,
+      "doy": 152,
+      "actual": 1.85,
+      "predicted": 3.315769967138293
+    },
+    {
+      "year": 2022,
+      "doy": 153,
+      "actual": 0.2,
+      "predicted": 2.401543448814826
+    },
+    {
+      "year": 2022,
+      "doy": 154,
+      "actual": 0.14,
+      "predicted": 0.21287480818345622
+    },
+    {
+      "year": 2022,
+      "doy": 155,
+      "actual": 0.0,
+      "predicted": 0.01877018929985821
+    },
+    {
+      "year": 2022,
+      "doy": 156,
+      "actual": 0.0,
+      "predicted": 0.1830904203601689
+    },
+    {
+      "year": 2022,
+      "doy": 157,
+      "actual": 0.0,
+      "predicted": 0.14984467664193174
+    },
+    {
+      "year": 2022,
+      "doy": 158,
+      "actual": 0.0,
+      "predicted": 0.06666732560653515
+    },
+    {
+      "year": 2022,
+      "doy": 159,
+      "actual": 0.0,
+      "predicted": 0.009053954181357132
+    },
+    {
+      "year": 2022,
+      "doy": 160,
+      "actual": 0.0,
+      "predicted": 0.001341430001714539
+    },
+    {
+      "year": 2022,
+      "doy": 161,
+      "actual": 0.0,
+      "predicted": 0.014020112198140632
+    },
+    {
+      "year": 2022,
+      "doy": 162,
+      "actual": 0.0,
+      "predicted": 0.30461122313166317
+    },
+    {
+      "year": 2022,
+      "doy": 163,
+      "actual": 0.0,
+      "predicted": 0.014020112198140632
+    },
+    {
+      "year": 2022,
+      "doy": 164,
+      "actual": 0.0,
+      "predicted": 0.0020854865530196124
+    },
+    {
+      "year": 2022,
+      "doy": 165,
+      "actual": 0.0,
+      "predicted": 0.0020854865530196124
+    },
+    {
+      "year": 2022,
+      "doy": 166,
+      "actual": 0.0,
+      "predicted": 0.035482985389024786
+    },
+    {
+      "year": 2022,
+      "doy": 167,
+      "actual": 0.0,
+      "predicted": 0.013384997933342165
+    },
+    {
+      "year": 2022,
+      "doy": 168,
+      "actual": 0.0,
+      "predicted": 0.013384997933342165
+    },
+    {
+      "year": 2022,
+      "doy": 169,
+      "actual": 0.0,
+      "predicted": 0.12639032757961652
+    },
+    {
+      "year": 2022,
+      "doy": 170,
+      "actual": 0.0,
+      "predicted": 0.2180247682802257
+    },
+    {
+      "year": 2022,
+      "doy": 171,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 172,
+      "actual": 0.0,
+      "predicted": 0.0013934162861545803
+    },
+    {
+      "year": 2022,
+      "doy": 173,
+      "actual": 0.0,
+      "predicted": 0.0042142054266328935
+    },
+    {
+      "year": 2022,
+      "doy": 174,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 175,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 176,
+      "actual": 0.0,
+      "predicted": 0.1565998108418226
+    },
+    {
+      "year": 2022,
+      "doy": 177,
+      "actual": 0.0,
+      "predicted": 0.009180363443416389
+    },
+    {
+      "year": 2022,
+      "doy": 178,
+      "actual": 0.0,
+      "predicted": 0.034856601893157646
+    },
+    {
+      "year": 2022,
+      "doy": 179,
+      "actual": 1.3,
+      "predicted": 0.12230360183405098
+    },
+    {
+      "year": 2022,
+      "doy": 180,
+      "actual": 0.58,
+      "predicted": 0.06666732560653515
+    },
+    {
+      "year": 2022,
+      "doy": 181,
+      "actual": 0.0,
+      "predicted": 0.03263471250573165
+    },
+    {
+      "year": 2022,
+      "doy": 182,
+      "actual": 0.0,
+      "predicted": 0.019956030309305546
+    },
+    {
+      "year": 2022,
+      "doy": 183,
+      "actual": 0.0,
+      "predicted": 0.019956030309305546
+    },
+    {
+      "year": 2022,
+      "doy": 184,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2022,
+      "doy": 185,
+      "actual": 0.0,
+      "predicted": 0.009053954181357132
+    },
+    {
+      "year": 2022,
+      "doy": 186,
+      "actual": 0.0,
+      "predicted": 0.009053954181357132
+    },
+    {
+      "year": 2022,
+      "doy": 187,
+      "actual": 0.0,
+      "predicted": 0.009053954181357132
+    },
+    {
+      "year": 2022,
+      "doy": 188,
+      "actual": 0.0,
+      "predicted": 0.009053954181357132
+    },
+    {
+      "year": 2022,
+      "doy": 189,
+      "actual": 0.0,
+      "predicted": 0.0042142054266328935
+    },
+    {
+      "year": 2022,
+      "doy": 190,
+      "actual": 0.0,
+      "predicted": 0.001341430001714539
+    },
+    {
+      "year": 2022,
+      "doy": 191,
+      "actual": 0.0,
+      "predicted": 0.009053954181357132
+    },
+    {
+      "year": 2022,
+      "doy": 192,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 193,
+      "actual": 0.0,
+      "predicted": 0.0042142054266328935
+    },
+    {
+      "year": 2022,
+      "doy": 194,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 195,
+      "actual": 0.0,
+      "predicted": 0.0042142054266328935
+    },
+    {
+      "year": 2022,
+      "doy": 196,
+      "actual": 0.0,
+      "predicted": 0.0042142054266328935
+    },
+    {
+      "year": 2022,
+      "doy": 197,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 198,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 199,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 200,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 201,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 202,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 203,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 204,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 205,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 206,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 207,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 208,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 209,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 210,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 211,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 212,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 213,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 214,
+      "actual": 0.0,
+      "predicted": 0.12362171643440532
+    },
+    {
+      "year": 2022,
+      "doy": 215,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 216,
+      "actual": 0.01,
+      "predicted": 0.44174244315427647
+    },
+    {
+      "year": 2022,
+      "doy": 217,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 218,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 219,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 220,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 221,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 222,
+      "actual": 0.0,
+      "predicted": 0.33404171663699067
+    },
+    {
+      "year": 2022,
+      "doy": 223,
+      "actual": 0.22,
+      "predicted": 2.8016776371540555
+    },
+    {
+      "year": 2022,
+      "doy": 224,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 225,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 226,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 227,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 228,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 229,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 230,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 231,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 232,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 233,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 234,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 235,
+      "actual": 0.0,
+      "predicted": 0.3014976926327624
+    },
+    {
+      "year": 2022,
+      "doy": 236,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 237,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 238,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 239,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 240,
+      "actual": 0.0,
+      "predicted": 0.38562609303276285
+    },
+    {
+      "year": 2022,
+      "doy": 241,
+      "actual": 0.0,
+      "predicted": 0.04825869134269551
+    },
+    {
+      "year": 2022,
+      "doy": 242,
+      "actual": 0.0,
+      "predicted": 0.04825869134269551
+    },
+    {
+      "year": 2022,
+      "doy": 243,
+      "actual": 0.17,
+      "predicted": 0.05626110981551007
+    },
+    {
+      "year": 2022,
+      "doy": 244,
+      "actual": 9.25,
+      "predicted": 2.2985244353236665
+    },
+    {
+      "year": 2022,
+      "doy": 245,
+      "actual": 0.0,
+      "predicted": 0.21612178403387172
+    },
+    {
+      "year": 2022,
+      "doy": 246,
+      "actual": 0.13,
+      "predicted": 0.043550755876770576
+    },
+    {
+      "year": 2022,
+      "doy": 247,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 248,
+      "actual": 0.0,
+      "predicted": 0.012861070407417206
+    },
+    {
+      "year": 2022,
+      "doy": 249,
+      "actual": 0.02,
+      "predicted": 0.060291801852658485
+    },
+    {
+      "year": 2022,
+      "doy": 250,
+      "actual": 0.13,
+      "predicted": 0.2212879839306634
+    },
+    {
+      "year": 2022,
+      "doy": 251,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 252,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 253,
+      "actual": 0.0,
+      "predicted": 0.867953176309092
+    },
+    {
+      "year": 2022,
+      "doy": 254,
+      "actual": 0.93,
+      "predicted": 0.07170091187833864
+    },
+    {
+      "year": 2022,
+      "doy": 255,
+      "actual": 0.0,
+      "predicted": 0.06929699183616354
+    },
+    {
+      "year": 2022,
+      "doy": 256,
+      "actual": 0.0,
+      "predicted": 0.057305410188976044
+    },
+    {
+      "year": 2022,
+      "doy": 257,
+      "actual": 0.0,
+      "predicted": 0.05190976070823053
+    },
+    {
+      "year": 2022,
+      "doy": 258,
+      "actual": 0.0,
+      "predicted": 0.013993012048155966
+    },
+    {
+      "year": 2022,
+      "doy": 259,
+      "actual": 0.13,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 260,
+      "actual": 0.0,
+      "predicted": 0.014422768501210534
+    },
+    {
+      "year": 2022,
+      "doy": 261,
+      "actual": 0.0,
+      "predicted": 0.002347683339448198
+    },
+    {
+      "year": 2022,
+      "doy": 262,
+      "actual": 0.0,
+      "predicted": 0.04830037178671921
+    },
+    {
+      "year": 2022,
+      "doy": 263,
+      "actual": 0.0,
+      "predicted": 0.11251914266978469
+    },
+    {
+      "year": 2022,
+      "doy": 264,
+      "actual": 0.0,
+      "predicted": 0.010954440412998237
+    },
+    {
+      "year": 2022,
+      "doy": 265,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 266,
+      "actual": 0.0,
+      "predicted": 0.010954440412998237
+    },
+    {
+      "year": 2022,
+      "doy": 267,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 268,
+      "actual": 0.0,
+      "predicted": 0.0930333211319463
+    },
+    {
+      "year": 2022,
+      "doy": 269,
+      "actual": 0.0,
+      "predicted": 4.492941078073997
+    },
+    {
+      "year": 2022,
+      "doy": 270,
+      "actual": 0.91,
+      "predicted": 0.7660842710539962
+    },
+    {
+      "year": 2022,
+      "doy": 271,
+      "actual": 0.02,
+      "predicted": 0.03752996094202025
+    },
+    {
+      "year": 2022,
+      "doy": 272,
+      "actual": 0.0,
+      "predicted": 0.09390667421571612
+    },
+    {
+      "year": 2022,
+      "doy": 273,
+      "actual": 0.0,
+      "predicted": 0.1171848234095474
+    },
+    {
+      "year": 2022,
+      "doy": 274,
+      "actual": 0.01,
+      "predicted": 0.26338625114169467
+    },
+    {
+      "year": 2022,
+      "doy": 275,
+      "actual": 0.0,
+      "predicted": 0.41909803672747675
+    },
+    {
+      "year": 2022,
+      "doy": 276,
+      "actual": 0.68,
+      "predicted": 0.6264999504870555
+    },
+    {
+      "year": 2022,
+      "doy": 277,
+      "actual": 1.5,
+      "predicted": 1.3517772376723938
+    },
+    {
+      "year": 2022,
+      "doy": 278,
+      "actual": 0.03,
+      "predicted": 0.5254113891874937
+    },
+    {
+      "year": 2022,
+      "doy": 279,
+      "actual": 0.0,
+      "predicted": 0.10538001182072809
+    },
+    {
+      "year": 2022,
+      "doy": 280,
+      "actual": 0.08,
+      "predicted": 0.14631413204803262
+    },
+    {
+      "year": 2022,
+      "doy": 281,
+      "actual": 0.0,
+      "predicted": 0.037514929504641886
+    },
+    {
+      "year": 2022,
+      "doy": 282,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2022,
+      "doy": 283,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2022,
+      "doy": 284,
+      "actual": 0.0,
+      "predicted": 0.1171848234095474
+    },
+    {
+      "year": 2022,
+      "doy": 285,
+      "actual": 0.0,
+      "predicted": 0.03018447798212681
+    },
+    {
+      "year": 2022,
+      "doy": 286,
+      "actual": 0.0,
+      "predicted": 0.17832702288003452
+    },
+    {
+      "year": 2022,
+      "doy": 287,
+      "actual": 0.0,
+      "predicted": 0.04856408317318935
+    },
+    {
+      "year": 2022,
+      "doy": 288,
+      "actual": 0.15,
+      "predicted": 0.051600343629220426
+    },
+    {
+      "year": 2022,
+      "doy": 289,
+      "actual": 2.37,
+      "predicted": 0.23759696623687454
+    },
+    {
+      "year": 2022,
+      "doy": 290,
+      "actual": 9.36,
+      "predicted": 1.6304047367882482
+    },
+    {
+      "year": 2022,
+      "doy": 291,
+      "actual": 0.63,
+      "predicted": 0.7374139708546986
+    },
+    {
+      "year": 2022,
+      "doy": 292,
+      "actual": 0.29,
+      "predicted": 0.0841789104500897
+    },
+    {
+      "year": 2022,
+      "doy": 293,
+      "actual": 0.0,
+      "predicted": 0.041863603001298454
+    },
+    {
+      "year": 2022,
+      "doy": 294,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 295,
+      "actual": 0.0,
+      "predicted": 0.10510973824778508
+    },
+    {
+      "year": 2022,
+      "doy": 296,
+      "actual": 0.0,
+      "predicted": 0.21452664526857812
+    },
+    {
+      "year": 2022,
+      "doy": 297,
+      "actual": 0.0,
+      "predicted": 0.009315729226977702
+    },
+    {
+      "year": 2022,
+      "doy": 298,
+      "actual": 1.48,
+      "predicted": 0.30094600318048204
+    },
+    {
+      "year": 2022,
+      "doy": 299,
+      "actual": 0.01,
+      "predicted": 0.06567687958236501
+    },
+    {
+      "year": 2022,
+      "doy": 300,
+      "actual": 0.0,
+      "predicted": 0.17108150075292725
+    },
+    {
+      "year": 2022,
+      "doy": 301,
+      "actual": 0.25,
+      "predicted": 0.16406274196442436
+    },
+    {
+      "year": 2022,
+      "doy": 302,
+      "actual": 1.95,
+      "predicted": 2.836003024450445
+    },
+    {
+      "year": 2022,
+      "doy": 303,
+      "actual": 2.41,
+      "predicted": 2.0399252063219437
+    },
+    {
+      "year": 2022,
+      "doy": 304,
+      "actual": 0.85,
+      "predicted": 0.6189567634308032
+    },
+    {
+      "year": 2022,
+      "doy": 305,
+      "actual": 0.0,
+      "predicted": 0.08784828315507304
+    },
+    {
+      "year": 2022,
+      "doy": 306,
+      "actual": 0.0,
+      "predicted": 0.028310547676587847
+    },
+    {
+      "year": 2022,
+      "doy": 307,
+      "actual": 0.0,
+      "predicted": 0.0434994820361539
+    },
+    {
+      "year": 2022,
+      "doy": 308,
+      "actual": 0.0,
+      "predicted": 0.0434994820361539
+    },
+    {
+      "year": 2022,
+      "doy": 309,
+      "actual": 0.0,
+      "predicted": 0.0434994820361539
+    },
+    {
+      "year": 2022,
+      "doy": 310,
+      "actual": 0.0,
+      "predicted": 0.0434994820361539
+    },
+    {
+      "year": 2022,
+      "doy": 311,
+      "actual": 0.0,
+      "predicted": 0.13437021391957107
+    },
+    {
+      "year": 2022,
+      "doy": 312,
+      "actual": 0.02,
+      "predicted": 0.14762235974214805
+    },
+    {
+      "year": 2022,
+      "doy": 313,
+      "actual": 4.1,
+      "predicted": 0.6266832951458264
+    },
+    {
+      "year": 2022,
+      "doy": 314,
+      "actual": 1.35,
+      "predicted": 2.0226964048524274
+    },
+    {
+      "year": 2022,
+      "doy": 315,
+      "actual": 4.19,
+      "predicted": 2.0803595722123984
+    },
+    {
+      "year": 2022,
+      "doy": 316,
+      "actual": 1.09,
+      "predicted": 2.9258139102079763
+    },
+    {
+      "year": 2022,
+      "doy": 317,
+      "actual": 0.0,
+      "predicted": 0.15788316262945742
+    },
+    {
+      "year": 2022,
+      "doy": 318,
+      "actual": 0.0,
+      "predicted": 0.04653574249218498
+    },
+    {
+      "year": 2022,
+      "doy": 319,
+      "actual": 0.0,
+      "predicted": 0.09107670466755223
+    },
+    {
+      "year": 2022,
+      "doy": 320,
+      "actual": 2.18,
+      "predicted": 3.9521493302133672
+    },
+    {
+      "year": 2022,
+      "doy": 321,
+      "actual": 11.23,
+      "predicted": 2.302518234829318
+    },
+    {
+      "year": 2022,
+      "doy": 322,
+      "actual": 2.13,
+      "predicted": 1.986836171647724
+    },
+    {
+      "year": 2022,
+      "doy": 323,
+      "actual": 0.86,
+      "predicted": 3.1311380169343357
+    },
+    {
+      "year": 2022,
+      "doy": 324,
+      "actual": 0.01,
+      "predicted": 0.0831834524725632
+    },
+    {
+      "year": 2022,
+      "doy": 325,
+      "actual": 0.0,
+      "predicted": 0.32765243957137613
+    },
+    {
+      "year": 2022,
+      "doy": 326,
+      "actual": 0.0,
+      "predicted": 0.5013639903451933
+    },
+    {
+      "year": 2022,
+      "doy": 327,
+      "actual": 2.28,
+      "predicted": 4.760690332150427
+    },
+    {
+      "year": 2022,
+      "doy": 328,
+      "actual": 1.81,
+      "predicted": 4.600520016671116
+    },
+    {
+      "year": 2022,
+      "doy": 329,
+      "actual": 0.19,
+      "predicted": 1.9097584139434143
+    },
+    {
+      "year": 2022,
+      "doy": 330,
+      "actual": 0.14,
+      "predicted": 1.743865583953014
+    },
+    {
+      "year": 2022,
+      "doy": 331,
+      "actual": 0.48,
+      "predicted": 3.590965884219068
+    },
+    {
+      "year": 2022,
+      "doy": 332,
+      "actual": 0.53,
+      "predicted": 1.1693912830594166
+    },
+    {
+      "year": 2022,
+      "doy": 333,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 334,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 335,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 336,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 337,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 338,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 339,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 340,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 341,
+      "actual": 0.0,
+      "predicted": 0.0968283709333148
+    },
+    {
+      "year": 2022,
+      "doy": 342,
+      "actual": 0.0,
+      "predicted": 0.08024276881389132
+    },
+    {
+      "year": 2022,
+      "doy": 343,
+      "actual": 0.0,
+      "predicted": 0.07855015600370731
+    },
+    {
+      "year": 2022,
+      "doy": 344,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 345,
+      "actual": 0.0,
+      "predicted": 0.2200532800463819
+    },
+    {
+      "year": 2022,
+      "doy": 346,
+      "actual": 0.07,
+      "predicted": 0.3100394468674292
+    },
+    {
+      "year": 2022,
+      "doy": 347,
+      "actual": 0.05,
+      "predicted": 0.0
+    },
+    {
+      "year": 2022,
+      "doy": 348,
+      "actual": 0.02,
+      "predicted": 0.32952019605321936
+    },
+    {
+      "year": 2022,
+      "doy": 349,
+      "actual": 0.0,
+      "predicted": 0.10387738698804659
+    },
+    {
+      "year": 2022,
+      "doy": 350,
+      "actual": 0.0,
+      "predicted": 0.1511725743078823
+    },
+    {
+      "year": 2022,
+      "doy": 351,
+      "actual": 0.04,
+      "predicted": 0.1511725743078823
+    },
+    {
+      "year": 2022,
+      "doy": 352,
+      "actual": 0.27,
+      "predicted": 0.2723341960825333
+    },
+    {
+      "year": 2022,
+      "doy": 353,
+      "actual": 3.11,
+      "predicted": 0.6829404574310116
+    },
+    {
+      "year": 2022,
+      "doy": 354,
+      "actual": 2.6,
+      "predicted": 2.8935190539798996
+    },
+    {
+      "year": 2022,
+      "doy": 355,
+      "actual": 0.13,
+      "predicted": 3.418057025961219
+    },
+    {
+      "year": 2022,
+      "doy": 356,
+      "actual": 18.98,
+      "predicted": 11.935600251266107
+    },
+    {
+      "year": 2022,
+      "doy": 357,
+      "actual": 12.0,
+      "predicted": 15.337863048166703
+    },
+    {
+      "year": 2022,
+      "doy": 358,
+      "actual": 5.3,
+      "predicted": 5.8836682568329275
+    },
+    {
+      "year": 2022,
+      "doy": 359,
+      "actual": 15.32,
+      "predicted": 9.396707550489008
+    },
+    {
+      "year": 2022,
+      "doy": 360,
+      "actual": 3.25,
+      "predicted": 5.05299725374734
+    },
+    {
+      "year": 2022,
+      "doy": 361,
+      "actual": 1.27,
+      "predicted": 2.121373536650424
+    },
+    {
+      "year": 2022,
+      "doy": 362,
+      "actual": 2.93,
+      "predicted": 3.716502343441521
+    },
+    {
+      "year": 2022,
+      "doy": 363,
+      "actual": 1.43,
+      "predicted": 9.50820360092064
+    },
+    {
+      "year": 2022,
+      "doy": 364,
+      "actual": 0.0,
+      "predicted": 1.755086209769845
+    },
+    {
+      "year": 2022,
+      "doy": 365,
+      "actual": 0.0,
+      "predicted": 1.6219765254051466
+    },
+    {
+      "year": 2023,
+      "doy": 1,
+      "actual": 0.28,
+      "predicted": 2.7409354463132
+    },
+    {
+      "year": 2023,
+      "doy": 2,
+      "actual": 0.48,
+      "predicted": 1.4394819920820767
+    },
+    {
+      "year": 2023,
+      "doy": 3,
+      "actual": 1.87,
+      "predicted": 3.332254474184485
+    },
+    {
+      "year": 2023,
+      "doy": 4,
+      "actual": 8.5,
+      "predicted": 6.470043082592786
+    },
+    {
+      "year": 2023,
+      "doy": 5,
+      "actual": 2.24,
+      "predicted": 5.9910007886258825
+    },
+    {
+      "year": 2023,
+      "doy": 6,
+      "actual": 0.06,
+      "predicted": 0.8232109699273147
+    },
+    {
+      "year": 2023,
+      "doy": 7,
+      "actual": 3.38,
+      "predicted": 1.2328093004289782
+    },
+    {
+      "year": 2023,
+      "doy": 8,
+      "actual": 54.38,
+      "predicted": 14.15852146599842
+    },
+    {
+      "year": 2023,
+      "doy": 9,
+      "actual": 15.11,
+      "predicted": 13.375084674928443
+    },
+    {
+      "year": 2023,
+      "doy": 10,
+      "actual": 0.54,
+      "predicted": 4.6879590177400035
+    },
+    {
+      "year": 2023,
+      "doy": 11,
+      "actual": 10.03,
+      "predicted": 5.582419743243382
+    },
+    {
+      "year": 2023,
+      "doy": 12,
+      "actual": 4.94,
+      "predicted": 4.139432550301777
+    },
+    {
+      "year": 2023,
+      "doy": 13,
+      "actual": 0.0,
+      "predicted": 0.520240311618864
+    },
+    {
+      "year": 2023,
+      "doy": 14,
+      "actual": 0.0,
+      "predicted": 0.2658987476098361
+    },
+    {
+      "year": 2023,
+      "doy": 15,
+      "actual": 0.0,
+      "predicted": 0.2708692609668816
+    },
+    {
+      "year": 2023,
+      "doy": 16,
+      "actual": 0.0,
+      "predicted": 0.2530114605149346
+    },
+    {
+      "year": 2023,
+      "doy": 17,
+      "actual": 0.0,
+      "predicted": 0.5297664153300448
+    },
+    {
+      "year": 2023,
+      "doy": 18,
+      "actual": 0.0,
+      "predicted": 1.259857238768415
+    },
+    {
+      "year": 2023,
+      "doy": 19,
+      "actual": 0.0,
+      "predicted": 0.3656553348176139
+    },
+    {
+      "year": 2023,
+      "doy": 20,
+      "actual": 0.02,
+      "predicted": 0.4510090936187277
+    },
+    {
+      "year": 2023,
+      "doy": 21,
+      "actual": 0.01,
+      "predicted": 0.7309702007690626
+    },
+    {
+      "year": 2023,
+      "doy": 22,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 23,
+      "actual": 0.0,
+      "predicted": 0.01087848464568691
+    },
+    {
+      "year": 2023,
+      "doy": 24,
+      "actual": 0.0,
+      "predicted": 0.04855237563828385
+    },
+    {
+      "year": 2023,
+      "doy": 25,
+      "actual": 0.0,
+      "predicted": 0.48953796607430955
+    },
+    {
+      "year": 2023,
+      "doy": 26,
+      "actual": 0.0,
+      "predicted": 1.0253839349235454
+    },
+    {
+      "year": 2023,
+      "doy": 27,
+      "actual": 2.69,
+      "predicted": 3.5153391043795374
+    },
+    {
+      "year": 2023,
+      "doy": 28,
+      "actual": 2.37,
+      "predicted": 6.007459630307351
+    },
+    {
+      "year": 2023,
+      "doy": 29,
+      "actual": 17.48,
+      "predicted": 13.512543499276179
+    },
+    {
+      "year": 2023,
+      "doy": 30,
+      "actual": 17.87,
+      "predicted": 25.749309844408437
+    },
+    {
+      "year": 2023,
+      "doy": 31,
+      "actual": 5.88,
+      "predicted": 12.899187245002686
+    },
+    {
+      "year": 2023,
+      "doy": 32,
+      "actual": 1.05,
+      "predicted": 4.26777321666958
+    },
+    {
+      "year": 2023,
+      "doy": 33,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 34,
+      "actual": 0.02,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 35,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 36,
+      "actual": 0.25,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 37,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 38,
+      "actual": 0.45,
+      "predicted": 0.6738244658794206
+    },
+    {
+      "year": 2023,
+      "doy": 39,
+      "actual": 0.06,
+      "predicted": 0.32050804806171684
+    },
+    {
+      "year": 2023,
+      "doy": 40,
+      "actual": 0.0,
+      "predicted": 0.2857962966200557
+    },
+    {
+      "year": 2023,
+      "doy": 41,
+      "actual": 0.0,
+      "predicted": 0.22786803072083403
+    },
+    {
+      "year": 2023,
+      "doy": 42,
+      "actual": 0.0,
+      "predicted": 0.091469500904205
+    },
+    {
+      "year": 2023,
+      "doy": 43,
+      "actual": 0.0,
+      "predicted": 0.026796517229595206
+    },
+    {
+      "year": 2023,
+      "doy": 44,
+      "actual": 0.0,
+      "predicted": 0.12907370276893607
+    },
+    {
+      "year": 2023,
+      "doy": 45,
+      "actual": 0.0,
+      "predicted": 0.05861192482773996
+    },
+    {
+      "year": 2023,
+      "doy": 46,
+      "actual": 0.0,
+      "predicted": 0.04518109269761171
+    },
+    {
+      "year": 2023,
+      "doy": 47,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 48,
+      "actual": 0.57,
+      "predicted": 0.2824505221985637
+    },
+    {
+      "year": 2023,
+      "doy": 49,
+      "actual": 0.65,
+      "predicted": 0.6203317337447287
+    },
+    {
+      "year": 2023,
+      "doy": 50,
+      "actual": 0.82,
+      "predicted": 0.7457848540553265
+    },
+    {
+      "year": 2023,
+      "doy": 51,
+      "actual": 0.0,
+      "predicted": 0.47730699804048154
+    },
+    {
+      "year": 2023,
+      "doy": 52,
+      "actual": 0.0,
+      "predicted": 0.5091019252519722
+    },
+    {
+      "year": 2023,
+      "doy": 53,
+      "actual": 0.0,
+      "predicted": 0.36964438366002034
+    },
+    {
+      "year": 2023,
+      "doy": 54,
+      "actual": 0.0,
+      "predicted": 0.41621908317441675
+    },
+    {
+      "year": 2023,
+      "doy": 55,
+      "actual": 0.0,
+      "predicted": 1.1266832451288091
+    },
+    {
+      "year": 2023,
+      "doy": 56,
+      "actual": 0.0,
+      "predicted": 0.5358563870017609
+    },
+    {
+      "year": 2023,
+      "doy": 57,
+      "actual": 0.0,
+      "predicted": 0.6884348671439368
+    },
+    {
+      "year": 2023,
+      "doy": 58,
+      "actual": 0.0,
+      "predicted": 0.31537641346024387
+    },
+    {
+      "year": 2023,
+      "doy": 59,
+      "actual": 0.0,
+      "predicted": 0.4803936461070383
+    },
+    {
+      "year": 2023,
+      "doy": 60,
+      "actual": 0.0,
+      "predicted": 0.9581824324648509
+    },
+    {
+      "year": 2023,
+      "doy": 61,
+      "actual": 0.0,
+      "predicted": 0.3808134983572628
+    },
+    {
+      "year": 2023,
+      "doy": 62,
+      "actual": 0.01,
+      "predicted": 0.07114510448669982
+    },
+    {
+      "year": 2023,
+      "doy": 63,
+      "actual": 0.38,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 64,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 65,
+      "actual": 0.0,
+      "predicted": 0.2992901415427692
+    },
+    {
+      "year": 2023,
+      "doy": 66,
+      "actual": 0.0,
+      "predicted": 0.03489040770501889
+    },
+    {
+      "year": 2023,
+      "doy": 67,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 68,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 69,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 70,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 71,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 72,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 73,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 74,
+      "actual": 0.0,
+      "predicted": 0.019941756069598065
+    },
+    {
+      "year": 2023,
+      "doy": 75,
+      "actual": 0.0,
+      "predicted": 0.018576798626000885
+    },
+    {
+      "year": 2023,
+      "doy": 76,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 77,
+      "actual": 0.0,
+      "predicted": 0.10495069512683047
+    },
+    {
+      "year": 2023,
+      "doy": 78,
+      "actual": 5.8,
+      "predicted": 3.4165237065299214
+    },
+    {
+      "year": 2023,
+      "doy": 79,
+      "actual": 0.04,
+      "predicted": 0.2716313653101769
+    },
+    {
+      "year": 2023,
+      "doy": 80,
+      "actual": 0.0,
+      "predicted": 0.14657612459380828
+    },
+    {
+      "year": 2023,
+      "doy": 81,
+      "actual": 0.0,
+      "predicted": 0.1324068902798932
+    },
+    {
+      "year": 2023,
+      "doy": 82,
+      "actual": 0.14,
+      "predicted": 0.420361819693623
+    },
+    {
+      "year": 2023,
+      "doy": 83,
+      "actual": 0.06,
+      "predicted": 0.03081317661595354
+    },
+    {
+      "year": 2023,
+      "doy": 84,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 85,
+      "actual": 0.0,
+      "predicted": 0.024149193395950893
+    },
+    {
+      "year": 2023,
+      "doy": 86,
+      "actual": 0.0,
+      "predicted": 0.24390585889938207
+    },
+    {
+      "year": 2023,
+      "doy": 87,
+      "actual": 0.0,
+      "predicted": 0.4877648566199445
+    },
+    {
+      "year": 2023,
+      "doy": 88,
+      "actual": 0.0,
+      "predicted": 0.42985894185597473
+    },
+    {
+      "year": 2023,
+      "doy": 89,
+      "actual": 0.65,
+      "predicted": 0.6130391524374987
+    },
+    {
+      "year": 2023,
+      "doy": 90,
+      "actual": 10.85,
+      "predicted": 1.0569371782863533
+    },
+    {
+      "year": 2023,
+      "doy": 91,
+      "actual": 4.46,
+      "predicted": 5.605945385527537
+    },
+    {
+      "year": 2023,
+      "doy": 92,
+      "actual": 0.32,
+      "predicted": 0.8169979411668742
+    },
+    {
+      "year": 2023,
+      "doy": 93,
+      "actual": 0.55,
+      "predicted": 1.0146275853542834
+    },
+    {
+      "year": 2023,
+      "doy": 94,
+      "actual": 0.04,
+      "predicted": 0.4459852683878839
+    },
+    {
+      "year": 2023,
+      "doy": 95,
+      "actual": 0.0,
+      "predicted": 1.123389860874475
+    },
+    {
+      "year": 2023,
+      "doy": 96,
+      "actual": 0.0,
+      "predicted": 0.5915922590500075
+    },
+    {
+      "year": 2023,
+      "doy": 97,
+      "actual": 0.0,
+      "predicted": 0.08022058156838532
+    },
+    {
+      "year": 2023,
+      "doy": 98,
+      "actual": 0.0,
+      "predicted": 0.061605981260794355
+    },
+    {
+      "year": 2023,
+      "doy": 99,
+      "actual": 0.0,
+      "predicted": 0.061605981260794355
+    },
+    {
+      "year": 2023,
+      "doy": 100,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 101,
+      "actual": 0.0,
+      "predicted": 0.006384915937854856
+    },
+    {
+      "year": 2023,
+      "doy": 102,
+      "actual": 0.0,
+      "predicted": 0.43164125475553505
+    },
+    {
+      "year": 2023,
+      "doy": 103,
+      "actual": 0.0,
+      "predicted": 1.8621300757951758
+    },
+    {
+      "year": 2023,
+      "doy": 104,
+      "actual": 0.01,
+      "predicted": 0.4989101397817333
+    },
+    {
+      "year": 2023,
+      "doy": 105,
+      "actual": 21.68,
+      "predicted": 8.598085609515806
+    },
+    {
+      "year": 2023,
+      "doy": 106,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 107,
+      "actual": 0.0,
+      "predicted": 0.030977007436687652
+    },
+    {
+      "year": 2023,
+      "doy": 108,
+      "actual": 0.0,
+      "predicted": 0.04917955835604036
+    },
+    {
+      "year": 2023,
+      "doy": 109,
+      "actual": 0.0,
+      "predicted": 0.030471605414026104
+    },
+    {
+      "year": 2023,
+      "doy": 110,
+      "actual": 0.0,
+      "predicted": 0.08262450161056042
+    },
+    {
+      "year": 2023,
+      "doy": 111,
+      "actual": 0.0,
+      "predicted": 0.032875525456201204
+    },
+    {
+      "year": 2023,
+      "doy": 112,
+      "actual": 0.0,
+      "predicted": 0.050989438699901884
+    },
+    {
+      "year": 2023,
+      "doy": 113,
+      "actual": 0.0,
+      "predicted": 0.032875525456201204
+    },
+    {
+      "year": 2023,
+      "doy": 114,
+      "actual": 0.0,
+      "predicted": 0.08262450161056042
+    },
+    {
+      "year": 2023,
+      "doy": 115,
+      "actual": 0.0,
+      "predicted": 0.08262450161056042
+    },
+    {
+      "year": 2023,
+      "doy": 116,
+      "actual": 0.0,
+      "predicted": 0.3495015060541383
+    },
+    {
+      "year": 2023,
+      "doy": 117,
+      "actual": 0.0,
+      "predicted": 0.3100435426760943
+    },
+    {
+      "year": 2023,
+      "doy": 118,
+      "actual": 0.21,
+      "predicted": 1.077322778533104
+    },
+    {
+      "year": 2023,
+      "doy": 119,
+      "actual": 0.05,
+      "predicted": 0.15001680790837715
+    },
+    {
+      "year": 2023,
+      "doy": 120,
+      "actual": 0.0,
+      "predicted": 0.027809014005589466
+    },
+    {
+      "year": 2023,
+      "doy": 121,
+      "actual": 0.0,
+      "predicted": 0.08113857616863501
+    },
+    {
+      "year": 2023,
+      "doy": 122,
+      "actual": 0.0,
+      "predicted": 0.12317360774225314
+    },
+    {
+      "year": 2023,
+      "doy": 123,
+      "actual": 0.0,
+      "predicted": 0.18549491391279455
+    },
+    {
+      "year": 2023,
+      "doy": 124,
+      "actual": 0.0,
+      "predicted": 0.0841748366246661
+    },
+    {
+      "year": 2023,
+      "doy": 125,
+      "actual": 0.0,
+      "predicted": 0.08113857616863501
+    },
+    {
+      "year": 2023,
+      "doy": 126,
+      "actual": 0.0,
+      "predicted": 0.08610473418541847
+    },
+    {
+      "year": 2023,
+      "doy": 127,
+      "actual": 0.0,
+      "predicted": 0.08113857616863501
+    },
+    {
+      "year": 2023,
+      "doy": 128,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 129,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 130,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 131,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 132,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 133,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 134,
+      "actual": 0.08,
+      "predicted": 0.08733459320823153
+    },
+    {
+      "year": 2023,
+      "doy": 135,
+      "actual": 1.05,
+      "predicted": 0.908304490777459
+    },
+    {
+      "year": 2023,
+      "doy": 136,
+      "actual": 0.0,
+      "predicted": 0.0841748366246661
+    },
+    {
+      "year": 2023,
+      "doy": 137,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 138,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 139,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 140,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 141,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 142,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 143,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 144,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2023,
+      "doy": 145,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2023,
+      "doy": 146,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 147,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 148,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 149,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 150,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 151,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2023,
+      "doy": 152,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2023,
+      "doy": 153,
+      "actual": 0.0,
+      "predicted": 0.019938563333752903
+    },
+    {
+      "year": 2023,
+      "doy": 154,
+      "actual": 0.0,
+      "predicted": 0.0249047213505364
+    },
+    {
+      "year": 2023,
+      "doy": 155,
+      "actual": 0.4,
+      "predicted": 0.6448769319769599
+    },
+    {
+      "year": 2023,
+      "doy": 156,
+      "actual": 0.0,
+      "predicted": 0.2520128834465032
+    },
+    {
+      "year": 2023,
+      "doy": 157,
+      "actual": 0.0,
+      "predicted": 0.7731376351013515
+    },
+    {
+      "year": 2023,
+      "doy": 158,
+      "actual": 0.31,
+      "predicted": 1.5857720136509297
+    },
+    {
+      "year": 2023,
+      "doy": 159,
+      "actual": 0.0,
+      "predicted": 0.08113857616863501
+    },
+    {
+      "year": 2023,
+      "doy": 160,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 161,
+      "actual": 0.0,
+      "predicted": 0.020700086860610614
+    },
+    {
+      "year": 2023,
+      "doy": 162,
+      "actual": 0.0,
+      "predicted": 0.3441603372553533
+    },
+    {
+      "year": 2023,
+      "doy": 163,
+      "actual": 0.0,
+      "predicted": 0.4604170143816776
+    },
+    {
+      "year": 2023,
+      "doy": 164,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 165,
+      "actual": 0.0,
+      "predicted": 0.020700086860610614
+    },
+    {
+      "year": 2023,
+      "doy": 166,
+      "actual": 0.0,
+      "predicted": 0.020700086860610614
+    },
+    {
+      "year": 2023,
+      "doy": 167,
+      "actual": 0.0,
+      "predicted": 0.020700086860610614
+    },
+    {
+      "year": 2023,
+      "doy": 168,
+      "actual": 0.0,
+      "predicted": 0.020700086860610614
+    },
+    {
+      "year": 2023,
+      "doy": 169,
+      "actual": 0.0,
+      "predicted": 0.0614790979546837
+    },
+    {
+      "year": 2023,
+      "doy": 170,
+      "actual": 0.0,
+      "predicted": 0.340564057733037
+    },
+    {
+      "year": 2023,
+      "doy": 171,
+      "actual": 0.02,
+      "predicted": 0.2750491752381006
+    },
+    {
+      "year": 2023,
+      "doy": 172,
+      "actual": 0.2,
+      "predicted": 1.693579132955164
+    },
+    {
+      "year": 2023,
+      "doy": 173,
+      "actual": 0.13,
+      "predicted": 0.035670972961762734
+    },
+    {
+      "year": 2023,
+      "doy": 174,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2023,
+      "doy": 175,
+      "actual": 0.0,
+      "predicted": 0.04740887482752447
+    },
+    {
+      "year": 2023,
+      "doy": 176,
+      "actual": 0.0,
+      "predicted": 0.1681195342590168
+    },
+    {
+      "year": 2023,
+      "doy": 177,
+      "actual": 0.32,
+      "predicted": 0.8616674309310455
+    },
+    {
+      "year": 2023,
+      "doy": 178,
+      "actual": 7.26,
+      "predicted": 3.4248684481474285
+    },
+    {
+      "year": 2023,
+      "doy": 179,
+      "actual": 8.07,
+      "predicted": 7.0082596566834185
+    },
+    {
+      "year": 2023,
+      "doy": 180,
+      "actual": 1.66,
+      "predicted": 2.508701565749222
+    },
+    {
+      "year": 2023,
+      "doy": 181,
+      "actual": 0.7,
+      "predicted": 3.3373917622087705
+    },
+    {
+      "year": 2023,
+      "doy": 182,
+      "actual": 11.73,
+      "predicted": 15.106828338526906
+    },
+    {
+      "year": 2023,
+      "doy": 183,
+      "actual": 5.38,
+      "predicted": 16.262400338982673
+    },
+    {
+      "year": 2023,
+      "doy": 184,
+      "actual": 0.28,
+      "predicted": 3.02762370720488
+    },
+    {
+      "year": 2023,
+      "doy": 185,
+      "actual": 0.12,
+      "predicted": 0.09987705906319419
+    },
+    {
+      "year": 2023,
+      "doy": 186,
+      "actual": 0.04,
+      "predicted": 0.2011357860332888
+    },
+    {
+      "year": 2023,
+      "doy": 187,
+      "actual": 0.0,
+      "predicted": 0.07078030858260227
+    },
+    {
+      "year": 2023,
+      "doy": 188,
+      "actual": 0.0,
+      "predicted": 0.037478142241872466
+    },
+    {
+      "year": 2023,
+      "doy": 189,
+      "actual": 0.0,
+      "predicted": 0.0755980015343771
+    },
+    {
+      "year": 2023,
+      "doy": 190,
+      "actual": 0.0,
+      "predicted": 0.06666732560653515
+    },
+    {
+      "year": 2023,
+      "doy": 191,
+      "actual": 0.0,
+      "predicted": 0.001376327434856348
+    },
+    {
+      "year": 2023,
+      "doy": 192,
+      "actual": 0.0,
+      "predicted": 0.04941276788699349
+    },
+    {
+      "year": 2023,
+      "doy": 193,
+      "actual": 0.0,
+      "predicted": 0.04941276788699349
+    },
+    {
+      "year": 2023,
+      "doy": 194,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2023,
+      "doy": 195,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2023,
+      "doy": 196,
+      "actual": 0.0,
+      "predicted": 0.08113857616863501
+    },
+    {
+      "year": 2023,
+      "doy": 197,
+      "actual": 0.0,
+      "predicted": 0.5034102071162788
+    },
+    {
+      "year": 2023,
+      "doy": 198,
+      "actual": 0.0,
+      "predicted": 0.030704814944979238
+    },
+    {
+      "year": 2023,
+      "doy": 199,
+      "actual": 0.0,
+      "predicted": 0.030704814944979238
+    },
+    {
+      "year": 2023,
+      "doy": 200,
+      "actual": 0.0,
+      "predicted": 0.01877018929985821
+    },
+    {
+      "year": 2023,
+      "doy": 201,
+      "actual": 0.0,
+      "predicted": 0.046511390204737595
+    },
+    {
+      "year": 2023,
+      "doy": 202,
+      "actual": 0.0,
+      "predicted": 0.07646231244502351
+    },
+    {
+      "year": 2023,
+      "doy": 203,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2023,
+      "doy": 204,
+      "actual": 0.0,
+      "predicted": 0.02882291248290539
+    },
+    {
+      "year": 2023,
+      "doy": 205,
+      "actual": 0.0,
+      "predicted": 0.007802548223569861
+    },
+    {
+      "year": 2023,
+      "doy": 206,
+      "actual": 0.0,
+      "predicted": 0.02111038830326279
+    },
+    {
+      "year": 2023,
+      "doy": 207,
+      "actual": 0.0,
+      "predicted": 0.04997308618263717
+    },
+    {
+      "year": 2023,
+      "doy": 208,
+      "actual": 0.0,
+      "predicted": 1.0577362423072396
+    },
+    {
+      "year": 2023,
+      "doy": 209,
+      "actual": 1.96,
+      "predicted": 0.7543522013381546
+    },
+    {
+      "year": 2023,
+      "doy": 210,
+      "actual": 0.88,
+      "predicted": 3.3749539510263826
+    },
+    {
+      "year": 2023,
+      "doy": 211,
+      "actual": 0.29,
+      "predicted": 1.843384523341998
+    },
+    {
+      "year": 2023,
+      "doy": 212,
+      "actual": 0.01,
+      "predicted": 0.2376760495262169
+    },
+    {
+      "year": 2023,
+      "doy": 213,
+      "actual": 0.01,
+      "predicted": 0.08229293416259226
+    },
+    {
+      "year": 2023,
+      "doy": 214,
+      "actual": 0.0,
+      "predicted": 0.02882291248290539
+    },
+    {
+      "year": 2023,
+      "doy": 215,
+      "actual": 0.0,
+      "predicted": 0.1511711659023344
+    },
+    {
+      "year": 2023,
+      "doy": 216,
+      "actual": 0.0,
+      "predicted": 0.1511711659023344
+    },
+    {
+      "year": 2023,
+      "doy": 217,
+      "actual": 0.0,
+      "predicted": 0.18168311388996833
+    },
+    {
+      "year": 2023,
+      "doy": 218,
+      "actual": 0.0,
+      "predicted": 0.13522747213864958
+    },
+    {
+      "year": 2023,
+      "doy": 219,
+      "actual": 0.0,
+      "predicted": 0.03185917293893647
+    },
+    {
+      "year": 2023,
+      "doy": 220,
+      "actual": 0.0,
+      "predicted": 0.02882291248290539
+    },
+    {
+      "year": 2023,
+      "doy": 221,
+      "actual": 0.0,
+      "predicted": 0.07035830851747125
+    },
+    {
+      "year": 2023,
+      "doy": 222,
+      "actual": 0.0,
+      "predicted": 0.07035830851747125
+    },
+    {
+      "year": 2023,
+      "doy": 223,
+      "actual": 0.0,
+      "predicted": 0.021092921327710134
+    },
+    {
+      "year": 2023,
+      "doy": 224,
+      "actual": 0.0,
+      "predicted": 0.021092921327710134
+    },
+    {
+      "year": 2023,
+      "doy": 225,
+      "actual": 0.0,
+      "predicted": 0.021092921327710134
+    },
+    {
+      "year": 2023,
+      "doy": 226,
+      "actual": 0.0,
+      "predicted": 0.021092921327710134
+    },
+    {
+      "year": 2023,
+      "doy": 227,
+      "actual": 0.0,
+      "predicted": 0.024129181783741228
+    },
+    {
+      "year": 2023,
+      "doy": 228,
+      "actual": 0.0,
+      "predicted": 0.08479878695021598
+    },
+    {
+      "year": 2023,
+      "doy": 229,
+      "actual": 0.0,
+      "predicted": 0.06618418664262499
+    },
+    {
+      "year": 2023,
+      "doy": 230,
+      "actual": 0.0,
+      "predicted": 0.01237902268653634
+    },
+    {
+      "year": 2023,
+      "doy": 231,
+      "actual": 0.0,
+      "predicted": 0.02896337199954671
+    },
+    {
+      "year": 2023,
+      "doy": 232,
+      "actual": 0.0,
+      "predicted": 0.01688828683778436
+    },
+    {
+      "year": 2023,
+      "doy": 233,
+      "actual": 0.0,
+      "predicted": 0.018918537832365034
+    },
+    {
+      "year": 2023,
+      "doy": 234,
+      "actual": 0.0,
+      "predicted": 0.030993622994127376
+    },
+    {
+      "year": 2023,
+      "doy": 235,
+      "actual": 0.0,
+      "predicted": 0.01237902268653634
+    },
+    {
+      "year": 2023,
+      "doy": 236,
+      "actual": 0.0,
+      "predicted": 0.010348771691955692
+    },
+    {
+      "year": 2023,
+      "doy": 237,
+      "actual": 0.0,
+      "predicted": 0.007944851649780597
+    },
+    {
+      "year": 2023,
+      "doy": 238,
+      "actual": 0.0,
+      "predicted": 0.0031051028950563604
+    },
+    {
+      "year": 2023,
+      "doy": 239,
+      "actual": 0.0,
+      "predicted": 0.006220576310342814
+    },
+    {
+      "year": 2023,
+      "doy": 240,
+      "actual": 0.0,
+      "predicted": 0.01651175522577321
+    },
+    {
+      "year": 2023,
+      "doy": 241,
+      "actual": 0.0,
+      "predicted": 0.004436670064010859
+    },
+    {
+      "year": 2023,
+      "doy": 242,
+      "actual": 0.0,
+      "predicted": 0.01651175522577321
+    },
+    {
+      "year": 2023,
+      "doy": 243,
+      "actual": 0.0,
+      "predicted": 0.01651175522577321
+    },
+    {
+      "year": 2023,
+      "doy": 244,
+      "actual": 0.0,
+      "predicted": 0.01651175522577321
+    },
+    {
+      "year": 2023,
+      "doy": 245,
+      "actual": 0.0,
+      "predicted": 0.004436670064010859
+    },
+    {
+      "year": 2023,
+      "doy": 246,
+      "actual": 0.0,
+      "predicted": 0.01651175522577321
+    },
+    {
+      "year": 2023,
+      "doy": 247,
+      "actual": 0.0,
+      "predicted": 0.0045201735785856305
+    },
+    {
+      "year": 2023,
+      "doy": 248,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 249,
+      "actual": 0.0,
+      "predicted": 0.052289383379843866
+    },
+    {
+      "year": 2023,
+      "doy": 250,
+      "actual": 0.0,
+      "predicted": 0.0045201735785856305
+    },
+    {
+      "year": 2023,
+      "doy": 251,
+      "actual": 0.0,
+      "predicted": 0.0045201735785856305
+    },
+    {
+      "year": 2023,
+      "doy": 252,
+      "actual": 0.0,
+      "predicted": 0.19734696358436438
+    },
+    {
+      "year": 2023,
+      "doy": 253,
+      "actual": 0.0,
+      "predicted": 0.0045201735785856305
+    },
+    {
+      "year": 2023,
+      "doy": 254,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 255,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 256,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 257,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 258,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 259,
+      "actual": 0.0,
+      "predicted": 0.014422768501210534
+    },
+    {
+      "year": 2023,
+      "doy": 260,
+      "actual": 0.0,
+      "predicted": 0.014422768501210534
+    },
+    {
+      "year": 2023,
+      "doy": 261,
+      "actual": 0.0,
+      "predicted": 0.014422768501210534
+    },
+    {
+      "year": 2023,
+      "doy": 262,
+      "actual": 0.0,
+      "predicted": 0.01770185260700494
+    },
+    {
+      "year": 2023,
+      "doy": 263,
+      "actual": 0.0,
+      "predicted": 0.04526411133068817
+    },
+    {
+      "year": 2023,
+      "doy": 264,
+      "actual": 0.0,
+      "predicted": 0.04830037178671921
+    },
+    {
+      "year": 2023,
+      "doy": 265,
+      "actual": 0.0,
+      "predicted": 0.010954440412998237
+    },
+    {
+      "year": 2023,
+      "doy": 266,
+      "actual": 0.0,
+      "predicted": 0.010954440412998237
+    },
+    {
+      "year": 2023,
+      "doy": 267,
+      "actual": 0.0,
+      "predicted": 0.010954440412998237
+    },
+    {
+      "year": 2023,
+      "doy": 268,
+      "actual": 0.0,
+      "predicted": 0.010954440412998237
+    },
+    {
+      "year": 2023,
+      "doy": 269,
+      "actual": 0.0,
+      "predicted": 0.014422768501210534
+    },
+    {
+      "year": 2023,
+      "doy": 270,
+      "actual": 0.0,
+      "predicted": 0.010954440412998237
+    },
+    {
+      "year": 2023,
+      "doy": 271,
+      "actual": 0.0,
+      "predicted": 0.026009401258411037
+    },
+    {
+      "year": 2023,
+      "doy": 272,
+      "actual": 0.0,
+      "predicted": 0.11619764474402434
+    },
+    {
+      "year": 2023,
+      "doy": 273,
+      "actual": 0.0,
+      "predicted": 0.08281876771947685
+    },
+    {
+      "year": 2023,
+      "doy": 274,
+      "actual": 0.0,
+      "predicted": 0.10510973824778508
+    },
+    {
+      "year": 2023,
+      "doy": 275,
+      "actual": 0.0,
+      "predicted": 0.16997006001993795
+    },
+    {
+      "year": 2023,
+      "doy": 276,
+      "actual": 0.0,
+      "predicted": 0.16799029366683685
+    },
+    {
+      "year": 2023,
+      "doy": 277,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 278,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 279,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 280,
+      "actual": 0.0,
+      "predicted": 0.08962256468586417
+    },
+    {
+      "year": 2023,
+      "doy": 281,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 282,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 283,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 284,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 285,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 286,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 287,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 288,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 289,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 290,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 291,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 292,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 293,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 294,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 295,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 296,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 297,
+      "actual": 0.0,
+      "predicted": 0.04055118996067296
+    },
+    {
+      "year": 2023,
+      "doy": 298,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2023,
+      "doy": 299,
+      "actual": 0.0,
+      "predicted": 0.03018447798212681
+    },
+    {
+      "year": 2023,
+      "doy": 300,
+      "actual": 0.0,
+      "predicted": 0.028790489702716762
+    },
+    {
+      "year": 2023,
+      "doy": 301,
+      "actual": 0.0,
+      "predicted": 0.0434994820361539
+    },
+    {
+      "year": 2023,
+      "doy": 302,
+      "actual": 0.0,
+      "predicted": 0.03142439687439156
+    },
+    {
+      "year": 2023,
+      "doy": 303,
+      "actual": 0.0,
+      "predicted": 1.3028803816518584
+    },
+    {
+      "year": 2023,
+      "doy": 304,
+      "actual": 0.0,
+      "predicted": 0.0434994820361539
+    },
+    {
+      "year": 2023,
+      "doy": 305,
+      "actual": 0.0,
+      "predicted": 0.04653574249218498
+    },
+    {
+      "year": 2023,
+      "doy": 306,
+      "actual": 0.69,
+      "predicted": 0.3128601054951305
+    },
+    {
+      "year": 2023,
+      "doy": 307,
+      "actual": 0.0,
+      "predicted": 0.3015034537288989
+    },
+    {
+      "year": 2023,
+      "doy": 308,
+      "actual": 0.0,
+      "predicted": 0.08804044421152114
+    },
+    {
+      "year": 2023,
+      "doy": 309,
+      "actual": 0.0,
+      "predicted": 0.0434994820361539
+    },
+    {
+      "year": 2023,
+      "doy": 310,
+      "actual": 0.0,
+      "predicted": 0.0434994820361539
+    },
+    {
+      "year": 2023,
+      "doy": 311,
+      "actual": 0.0,
+      "predicted": 0.08804044421152114
+    },
+    {
+      "year": 2023,
+      "doy": 312,
+      "actual": 0.0,
+      "predicted": 0.27646683854575305
+    },
+    {
+      "year": 2023,
+      "doy": 313,
+      "actual": 0.03,
+      "predicted": 0.3733671265008302
+    },
+    {
+      "year": 2023,
+      "doy": 314,
+      "actual": 4.46,
+      "predicted": 0.5921631060795727
+    },
+    {
+      "year": 2023,
+      "doy": 315,
+      "actual": 1.68,
+      "predicted": 2.669994984678308
+    },
+    {
+      "year": 2023,
+      "doy": 316,
+      "actual": 0.05,
+      "predicted": 1.9362317644851827
+    },
+    {
+      "year": 2023,
+      "doy": 317,
+      "actual": 0.03,
+      "predicted": 0.8818948426384351
+    },
+    {
+      "year": 2023,
+      "doy": 318,
+      "actual": 0.0,
+      "predicted": 0.3925753480041677
+    },
+    {
+      "year": 2023,
+      "doy": 319,
+      "actual": 0.0,
+      "predicted": 0.25806963188129156
+    },
+    {
+      "year": 2023,
+      "doy": 320,
+      "actual": 10.15,
+      "predicted": 2.1779722641645627
+    },
+    {
+      "year": 2023,
+      "doy": 321,
+      "actual": 3.9,
+      "predicted": 5.312693536962515
+    },
+    {
+      "year": 2023,
+      "doy": 322,
+      "actual": 16.39,
+      "predicted": 4.530466698263981
+    },
+    {
+      "year": 2023,
+      "doy": 323,
+      "actual": 7.15,
+      "predicted": 7.857160405392305
+    },
+    {
+      "year": 2023,
+      "doy": 324,
+      "actual": 0.78,
+      "predicted": 0.9406286007805424
+    },
+    {
+      "year": 2023,
+      "doy": 325,
+      "actual": 0.37,
+      "predicted": 0.606778550389156
+    },
+    {
+      "year": 2023,
+      "doy": 326,
+      "actual": 0.0,
+      "predicted": 0.9303252438196676
+    },
+    {
+      "year": 2023,
+      "doy": 327,
+      "actual": 0.0,
+      "predicted": 0.10154190075594823
+    },
+    {
+      "year": 2023,
+      "doy": 328,
+      "actual": 0.0,
+      "predicted": 0.14402398751554038
+    },
+    {
+      "year": 2023,
+      "doy": 329,
+      "actual": 0.0,
+      "predicted": 0.21800515824523262
+    },
+    {
+      "year": 2023,
+      "doy": 330,
+      "actual": 11.23,
+      "predicted": 2.845075340160711
+    },
+    {
+      "year": 2023,
+      "doy": 331,
+      "actual": 0.0,
+      "predicted": 1.0966657328583211
+    },
+    {
+      "year": 2023,
+      "doy": 332,
+      "actual": 0.0,
+      "predicted": 0.33915148889493424
+    },
+    {
+      "year": 2023,
+      "doy": 333,
+      "actual": 6.33,
+      "predicted": 1.7146062411676133
+    },
+    {
+      "year": 2023,
+      "doy": 334,
+      "actual": 15.38,
+      "predicted": 7.8194281170158355
+    },
+    {
+      "year": 2023,
+      "doy": 335,
+      "actual": 0.0,
+      "predicted": 0.6550861094974503
+    },
+    {
+      "year": 2023,
+      "doy": 336,
+      "actual": 0.02,
+      "predicted": 0.46764352353239247
+    },
+    {
+      "year": 2023,
+      "doy": 337,
+      "actual": 0.0,
+      "predicted": 0.21764332223051125
+    },
+    {
+      "year": 2023,
+      "doy": 338,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 339,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 340,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 341,
+      "actual": 0.0,
+      "predicted": 0.5832326158882882
+    },
+    {
+      "year": 2023,
+      "doy": 342,
+      "actual": 0.0,
+      "predicted": 0.05092245131435037
+    },
+    {
+      "year": 2023,
+      "doy": 343,
+      "actual": 0.07,
+      "predicted": 0.5218129721341084
+    },
+    {
+      "year": 2023,
+      "doy": 344,
+      "actual": 0.37,
+      "predicted": 0.797533252371757
+    },
+    {
+      "year": 2023,
+      "doy": 345,
+      "actual": 0.01,
+      "predicted": 0.0363308527451405
+    },
+    {
+      "year": 2023,
+      "doy": 346,
+      "actual": 0.0,
+      "predicted": 0.016726633118260417
+    },
+    {
+      "year": 2023,
+      "doy": 347,
+      "actual": 0.0,
+      "predicted": 0.024224922247680847
+    },
+    {
+      "year": 2023,
+      "doy": 348,
+      "actual": 0.0,
+      "predicted": 0.12912110442514813
+    },
+    {
+      "year": 2023,
+      "doy": 349,
+      "actual": 0.0,
+      "predicted": 0.05092245131435037
+    },
+    {
+      "year": 2023,
+      "doy": 350,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 351,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 352,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 353,
+      "actual": 0.0,
+      "predicted": 0.13852065208514266
+    },
+    {
+      "year": 2023,
+      "doy": 354,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 355,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 356,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 357,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 358,
+      "actual": 0.0,
+      "predicted": 0.5458895931444835
+    },
+    {
+      "year": 2023,
+      "doy": 359,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 360,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 361,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2023,
+      "doy": 362,
+      "actual": 0.0,
+      "predicted": 0.01787037070913385
+    },
+    {
+      "year": 2023,
+      "doy": 363,
+      "actual": 0.0,
+      "predicted": 0.2459917090243162
+    },
+    {
+      "year": 2023,
+      "doy": 364,
+      "actual": 0.0,
+      "predicted": 0.1066106778357921
+    },
+    {
+      "year": 2023,
+      "doy": 365,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 1,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 2,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 3,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 4,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 5,
+      "actual": 0.0,
+      "predicted": 0.0431742171319053
+    },
+    {
+      "year": 2025,
+      "doy": 6,
+      "actual": 0.0,
+      "predicted": 0.0431742171319053
+    },
+    {
+      "year": 2025,
+      "doy": 7,
+      "actual": 0.0,
+      "predicted": 0.11044729411716683
+    },
+    {
+      "year": 2025,
+      "doy": 8,
+      "actual": 0.0,
+      "predicted": 0.20183415825638557
+    },
+    {
+      "year": 2025,
+      "doy": 9,
+      "actual": 0.0,
+      "predicted": 0.4421622561472739
+    },
+    {
+      "year": 2025,
+      "doy": 10,
+      "actual": 0.0,
+      "predicted": 0.06909319321752204
+    },
+    {
+      "year": 2025,
+      "doy": 11,
+      "actual": 0.04,
+      "predicted": 0.0014802227326701062
+    },
+    {
+      "year": 2025,
+      "doy": 12,
+      "actual": 0.22,
+      "predicted": 0.37831336331507487
+    },
+    {
+      "year": 2025,
+      "doy": 13,
+      "actual": 0.0,
+      "predicted": 0.7787099014648471
+    },
+    {
+      "year": 2025,
+      "doy": 14,
+      "actual": 0.0,
+      "predicted": 0.04180925968830811
+    },
+    {
+      "year": 2025,
+      "doy": 15,
+      "actual": 0.07,
+      "predicted": 1.9757620923469328
+    },
+    {
+      "year": 2025,
+      "doy": 16,
+      "actual": 0.0,
+      "predicted": 0.04180925968830811
+    },
+    {
+      "year": 2025,
+      "doy": 17,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 18,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 19,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 20,
+      "actual": 0.0,
+      "predicted": 0.08651195859913151
+    },
+    {
+      "year": 2025,
+      "doy": 21,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 22,
+      "actual": 0.0,
+      "predicted": 0.07994592707947362
+    },
+    {
+      "year": 2025,
+      "doy": 23,
+      "actual": 0.0,
+      "predicted": 0.18765760977210422
+    },
+    {
+      "year": 2025,
+      "doy": 24,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 25,
+      "actual": 0.0,
+      "predicted": 0.04180925968830811
+    },
+    {
+      "year": 2025,
+      "doy": 26,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 27,
+      "actual": 0.0,
+      "predicted": 0.010708231005051527
+    },
+    {
+      "year": 2025,
+      "doy": 28,
+      "actual": 1.02,
+      "predicted": 0.009343273561454323
+    },
+    {
+      "year": 2025,
+      "doy": 29,
+      "actual": 0.34,
+      "predicted": 0.06877308790448068
+    },
+    {
+      "year": 2025,
+      "doy": 30,
+      "actual": 0.0,
+      "predicted": 0.009343273561454323
+    },
+    {
+      "year": 2025,
+      "doy": 31,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 32,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 33,
+      "actual": 0.36,
+      "predicted": 0.10234766461748157
+    },
+    {
+      "year": 2025,
+      "doy": 34,
+      "actual": 0.15,
+      "predicted": 0.1420507098825127
+    },
+    {
+      "year": 2025,
+      "doy": 35,
+      "actual": 0.0,
+      "predicted": 0.09960563236317632
+    },
+    {
+      "year": 2025,
+      "doy": 36,
+      "actual": 0.09,
+      "predicted": 0.05908715377764134
+    },
+    {
+      "year": 2025,
+      "doy": 37,
+      "actual": 0.01,
+      "predicted": 0.05759392378615775
+    },
+    {
+      "year": 2025,
+      "doy": 38,
+      "actual": 0.0,
+      "predicted": 0.3788240831199554
+    },
+    {
+      "year": 2025,
+      "doy": 39,
+      "actual": 0.0,
+      "predicted": 0.20875276348355318
+    },
+    {
+      "year": 2025,
+      "doy": 40,
+      "actual": 0.0,
+      "predicted": 0.23607820260454823
+    },
+    {
+      "year": 2025,
+      "doy": 41,
+      "actual": 0.0,
+      "predicted": 0.0656009275114129
+    },
+    {
+      "year": 2025,
+      "doy": 42,
+      "actual": 0.0,
+      "predicted": 0.10117422030135209
+    },
+    {
+      "year": 2025,
+      "doy": 43,
+      "actual": 0.0,
+      "predicted": 1.0015591193756843
+    },
+    {
+      "year": 2025,
+      "doy": 44,
+      "actual": 0.96,
+      "predicted": 2.040285169600242
+    },
+    {
+      "year": 2025,
+      "doy": 45,
+      "actual": 1.2,
+      "predicted": 0.4792818371278909
+    },
+    {
+      "year": 2025,
+      "doy": 46,
+      "actual": 0.13,
+      "predicted": 0.13605092254725928
+    },
+    {
+      "year": 2025,
+      "doy": 47,
+      "actual": 0.0,
+      "predicted": 0.01591106403244973
+    },
+    {
+      "year": 2025,
+      "doy": 48,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 49,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 50,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 51,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 52,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 53,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 54,
+      "actual": 0.0,
+      "predicted": 0.10455880670017585
+    },
+    {
+      "year": 2025,
+      "doy": 55,
+      "actual": 0.0,
+      "predicted": 0.029468116221050892
+    },
+    {
+      "year": 2025,
+      "doy": 56,
+      "actual": 0.0,
+      "predicted": 0.01766718887645245
+    },
+    {
+      "year": 2025,
+      "doy": 57,
+      "actual": 0.0,
+      "predicted": 0.025985991072697383
+    },
+    {
+      "year": 2025,
+      "doy": 58,
+      "actual": 0.0,
+      "predicted": 0.01954986764294341
+    },
+    {
+      "year": 2025,
+      "doy": 59,
+      "actual": 0.0,
+      "predicted": 0.01954986764294341
+    },
+    {
+      "year": 2025,
+      "doy": 60,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 61,
+      "actual": 0.0,
+      "predicted": 0.01954986764294341
+    },
+    {
+      "year": 2025,
+      "doy": 62,
+      "actual": 0.0,
+      "predicted": 0.010708231005051527
+    },
+    {
+      "year": 2025,
+      "doy": 63,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 64,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 65,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 66,
+      "actual": 0.0,
+      "predicted": 0.060111948262450345
+    },
+    {
+      "year": 2025,
+      "doy": 67,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 68,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 69,
+      "actual": 0.0,
+      "predicted": 0.139166082833999
+    },
+    {
+      "year": 2025,
+      "doy": 70,
+      "actual": 0.0,
+      "predicted": 0.025985991072697383
+    },
+    {
+      "year": 2025,
+      "doy": 71,
+      "actual": 0.0,
+      "predicted": 0.07298166501988515
+    },
+    {
+      "year": 2025,
+      "doy": 72,
+      "actual": 0.09,
+      "predicted": 0.16782354393505444
+    },
+    {
+      "year": 2025,
+      "doy": 73,
+      "actual": 0.11,
+      "predicted": 0.42661750220236677
+    },
+    {
+      "year": 2025,
+      "doy": 74,
+      "actual": 0.0,
+      "predicted": 0.7299780033433084
+    },
+    {
+      "year": 2025,
+      "doy": 75,
+      "actual": 0.0,
+      "predicted": 0.01318284708256353
+    },
+    {
+      "year": 2025,
+      "doy": 76,
+      "actual": 0.08,
+      "predicted": 0.47180503521758627
+    },
+    {
+      "year": 2025,
+      "doy": 77,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 78,
+      "actual": 0.02,
+      "predicted": 0.3632207127846884
+    },
+    {
+      "year": 2025,
+      "doy": 79,
+      "actual": 2.06,
+      "predicted": 0.5532749959533574
+    },
+    {
+      "year": 2025,
+      "doy": 80,
+      "actual": 4.6,
+      "predicted": 3.2756562709605084
+    },
+    {
+      "year": 2025,
+      "doy": 81,
+      "actual": 2.96,
+      "predicted": 4.306764505346648
+    },
+    {
+      "year": 2025,
+      "doy": 82,
+      "actual": 0.7,
+      "predicted": 2.5257687202016177
+    },
+    {
+      "year": 2025,
+      "doy": 83,
+      "actual": 2.7,
+      "predicted": 3.011954616525973
+    },
+    {
+      "year": 2025,
+      "doy": 84,
+      "actual": 0.46,
+      "predicted": 1.5644378392252865
+    },
+    {
+      "year": 2025,
+      "doy": 85,
+      "actual": 0.97,
+      "predicted": 2.6492255542173626
+    },
+    {
+      "year": 2025,
+      "doy": 86,
+      "actual": 1.49,
+      "predicted": 2.088898372884076
+    },
+    {
+      "year": 2025,
+      "doy": 87,
+      "actual": 1.23,
+      "predicted": 2.368618415377014
+    },
+    {
+      "year": 2025,
+      "doy": 88,
+      "actual": 0.0,
+      "predicted": 0.8873311884677424
+    },
+    {
+      "year": 2025,
+      "doy": 89,
+      "actual": 1.29,
+      "predicted": 0.9151595040126139
+    },
+    {
+      "year": 2025,
+      "doy": 90,
+      "actual": 12.87,
+      "predicted": 7.940923123278724
+    },
+    {
+      "year": 2025,
+      "doy": 91,
+      "actual": 18.05,
+      "predicted": 11.281104180416534
+    },
+    {
+      "year": 2025,
+      "doy": 92,
+      "actual": 1.07,
+      "predicted": 2.142546565408751
+    },
+    {
+      "year": 2025,
+      "doy": 93,
+      "actual": 0.0,
+      "predicted": 0.10059983752283354
+    },
+    {
+      "year": 2025,
+      "doy": 94,
+      "actual": 0.0,
+      "predicted": 0.021921233112856698
+    },
+    {
+      "year": 2025,
+      "doy": 95,
+      "actual": 0.0,
+      "predicted": 0.025200317218651094
+    },
+    {
+      "year": 2025,
+      "doy": 96,
+      "actual": 0.0,
+      "predicted": 0.061605981260794355
+    },
+    {
+      "year": 2025,
+      "doy": 97,
+      "actual": 0.0,
+      "predicted": 0.060241023817197176
+    },
+    {
+      "year": 2025,
+      "doy": 98,
+      "actual": 0.0,
+      "predicted": 0.056766232506070186
+    },
+    {
+      "year": 2025,
+      "doy": 99,
+      "actual": 0.0,
+      "predicted": 0.007017256351710842
+    },
+    {
+      "year": 2025,
+      "doy": 100,
+      "actual": 0.0,
+      "predicted": 0.056766232506070186
+    },
+    {
+      "year": 2025,
+      "doy": 101,
+      "actual": 0.0,
+      "predicted": 0.0578051951046481
+    },
+    {
+      "year": 2025,
+      "doy": 102,
+      "actual": 0.0,
+      "predicted": 0.08740474012479243
+    },
+    {
+      "year": 2025,
+      "doy": 103,
+      "actual": 0.0,
+      "predicted": 0.16197770928102384
+    },
+    {
+      "year": 2025,
+      "doy": 104,
+      "actual": 0.0,
+      "predicted": 0.28191330844645995
+    },
+    {
+      "year": 2025,
+      "doy": 105,
+      "actual": 0.0,
+      "predicted": 0.23774159084800217
+    },
+    {
+      "year": 2025,
+      "doy": 106,
+      "actual": 0.0,
+      "predicted": 0.011455100372589752
+    },
+    {
+      "year": 2025,
+      "doy": 107,
+      "actual": 0.0,
+      "predicted": 0.0578051951046481
+    },
+    {
+      "year": 2025,
+      "doy": 108,
+      "actual": 0.0,
+      "predicted": 0.1152410383370066
+    },
+    {
+      "year": 2025,
+      "doy": 109,
+      "actual": 0.14,
+      "predicted": 0.28191330844645995
+    },
+    {
+      "year": 2025,
+      "doy": 110,
+      "actual": 0.01,
+      "predicted": 0.22387131143444422
+    },
+    {
+      "year": 2025,
+      "doy": 111,
+      "actual": 0.0,
+      "predicted": 0.014260925148610172
+    },
+    {
+      "year": 2025,
+      "doy": 112,
+      "actual": 0.0,
+      "predicted": 0.005403023836321219
+    },
+    {
+      "year": 2025,
+      "doy": 113,
+      "actual": 0.0,
+      "predicted": 0.006384915937854856
+    },
+    {
+      "year": 2025,
+      "doy": 114,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 115,
+      "actual": 0.0,
+      "predicted": 0.006384915937854856
+    },
+    {
+      "year": 2025,
+      "doy": 116,
+      "actual": 0.0,
+      "predicted": 0.05917015254824527
+    },
+    {
+      "year": 2025,
+      "doy": 117,
+      "actual": 0.0,
+      "predicted": 0.009421176393885936
+    },
+    {
+      "year": 2025,
+      "doy": 118,
+      "actual": 0.0,
+      "predicted": 0.05917015254824527
+    },
+    {
+      "year": 2025,
+      "doy": 119,
+      "actual": 0.0,
+      "predicted": 0.009421176393885936
+    },
+    {
+      "year": 2025,
+      "doy": 120,
+      "actual": 0.0,
+      "predicted": 0.009421176393885936
+    },
+    {
+      "year": 2025,
+      "doy": 121,
+      "actual": 0.0,
+      "predicted": 0.006244456421213537
+    },
+    {
+      "year": 2025,
+      "doy": 122,
+      "actual": 0.0,
+      "predicted": 0.008418839916558661
+    },
+    {
+      "year": 2025,
+      "doy": 123,
+      "actual": 0.0,
+      "predicted": 0.0043546649432742125
+    },
+    {
+      "year": 2025,
+      "doy": 124,
+      "actual": 0.0,
+      "predicted": 0.04825545424882257
+    },
+    {
+      "year": 2025,
+      "doy": 125,
+      "actual": 0.0,
+      "predicted": 0.06019007989394359
+    },
+    {
+      "year": 2025,
+      "doy": 126,
+      "actual": 0.0,
+      "predicted": 0.17705529141110832
+    },
+    {
+      "year": 2025,
+      "doy": 127,
+      "actual": 0.0,
+      "predicted": 0.06394890741776509
+    },
+    {
+      "year": 2025,
+      "doy": 128,
+      "actual": 0.0,
+      "predicted": 0.06394890741776509
+    },
+    {
+      "year": 2025,
+      "doy": 129,
+      "actual": 0.0,
+      "predicted": 0.06394890741776509
+    },
+    {
+      "year": 2025,
+      "doy": 130,
+      "actual": 0.0,
+      "predicted": 0.013258588671282908
+    },
+    {
+      "year": 2025,
+      "doy": 131,
+      "actual": 0.0,
+      "predicted": 0.06394890741776509
+    },
+    {
+      "year": 2025,
+      "doy": 132,
+      "actual": 0.0,
+      "predicted": 0.15220740936810284
+    },
+    {
+      "year": 2025,
+      "doy": 133,
+      "actual": 0.0,
+      "predicted": 0.06502982864866774
+    },
+    {
+      "year": 2025,
+      "doy": 134,
+      "actual": 0.0,
+      "predicted": 0.06019007989394359
+    },
+    {
+      "year": 2025,
+      "doy": 135,
+      "actual": 0.0,
+      "predicted": 0.008418839916558661
+    },
+    {
+      "year": 2025,
+      "doy": 136,
+      "actual": 0.0,
+      "predicted": 0.0042142054266328935
+    },
+    {
+      "year": 2025,
+      "doy": 137,
+      "actual": 0.0,
+      "predicted": 0.0042142054266328935
+    },
+    {
+      "year": 2025,
+      "doy": 138,
+      "actual": 0.0,
+      "predicted": 0.0042142054266328935
+    },
+    {
+      "year": 2025,
+      "doy": 139,
+      "actual": 0.0,
+      "predicted": 0.0042142054266328935
+    },
+    {
+      "year": 2025,
+      "doy": 140,
+      "actual": 0.0,
+      "predicted": 0.0042142054266328935
+    },
+    {
+      "year": 2025,
+      "doy": 141,
+      "actual": 0.0,
+      "predicted": 0.0042142054266328935
+    },
+    {
+      "year": 2025,
+      "doy": 142,
+      "actual": 0.0,
+      "predicted": 0.07761835808973047
+    },
+    {
+      "year": 2025,
+      "doy": 143,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 144,
+      "actual": 0.02,
+      "predicted": 0.16079849274350697
+    },
+    {
+      "year": 2025,
+      "doy": 145,
+      "actual": 0.0,
+      "predicted": 0.23118886212019474
+    },
+    {
+      "year": 2025,
+      "doy": 146,
+      "actual": 0.2,
+      "predicted": 3.041278575282138
+    },
+    {
+      "year": 2025,
+      "doy": 147,
+      "actual": 21.12,
+      "predicted": 9.687805353861235
+    },
+    {
+      "year": 2025,
+      "doy": 148,
+      "actual": 16.83,
+      "predicted": 22.492745016154288
+    },
+    {
+      "year": 2025,
+      "doy": 149,
+      "actual": 0.02,
+      "predicted": 0.25048769852375996
+    },
+    {
+      "year": 2025,
+      "doy": 150,
+      "actual": 0.0,
+      "predicted": 0.06409502209632133
+    },
+    {
+      "year": 2025,
+      "doy": 151,
+      "actual": 0.13,
+      "predicted": 0.08149723080983569
+    },
+    {
+      "year": 2025,
+      "doy": 152,
+      "actual": 0.0,
+      "predicted": 0.03266044929009764
+    },
+    {
+      "year": 2025,
+      "doy": 153,
+      "actual": 0.0,
+      "predicted": 0.06328944558599943
+    },
+    {
+      "year": 2025,
+      "doy": 154,
+      "actual": 0.0,
+      "predicted": 0.06920395052351401
+    },
+    {
+      "year": 2025,
+      "doy": 155,
+      "actual": 0.0,
+      "predicted": 0.08610473418541847
+    },
+    {
+      "year": 2025,
+      "doy": 156,
+      "actual": 0.0,
+      "predicted": 0.06920395052351401
+    },
+    {
+      "year": 2025,
+      "doy": 157,
+      "actual": 0.0,
+      "predicted": 0.08914099464144956
+    },
+    {
+      "year": 2025,
+      "doy": 158,
+      "actual": 0.0,
+      "predicted": 0.0841748366246661
+    },
+    {
+      "year": 2025,
+      "doy": 159,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2025,
+      "doy": 160,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 161,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 162,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 163,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2025,
+      "doy": 164,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 165,
+      "actual": 0.0,
+      "predicted": 0.06898905814914984
+    },
+    {
+      "year": 2025,
+      "doy": 166,
+      "actual": 0.0,
+      "predicted": 0.05408884948999442
+    },
+    {
+      "year": 2025,
+      "doy": 167,
+      "actual": 0.0,
+      "predicted": 0.03263471250573165
+    },
+    {
+      "year": 2025,
+      "doy": 168,
+      "actual": 0.0,
+      "predicted": 0.03263471250573165
+    },
+    {
+      "year": 2025,
+      "doy": 169,
+      "actual": 0.0,
+      "predicted": 0.03263471250573165
+    },
+    {
+      "year": 2025,
+      "doy": 170,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 171,
+      "actual": 0.0,
+      "predicted": 0.03263471250573165
+    },
+    {
+      "year": 2025,
+      "doy": 172,
+      "actual": 0.0,
+      "predicted": 0.03263471250573165
+    },
+    {
+      "year": 2025,
+      "doy": 173,
+      "actual": 0.0,
+      "predicted": 0.07720636899632856
+    },
+    {
+      "year": 2025,
+      "doy": 174,
+      "actual": 0.0,
+      "predicted": 0.07417010854029747
+    },
+    {
+      "year": 2025,
+      "doy": 175,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2025,
+      "doy": 176,
+      "actual": 0.0,
+      "predicted": 0.03263471250573165
+    },
+    {
+      "year": 2025,
+      "doy": 177,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 178,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 179,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2025,
+      "doy": 180,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2025,
+      "doy": 181,
+      "actual": 0.0,
+      "predicted": 0.15263797396775255
+    },
+    {
+      "year": 2025,
+      "doy": 182,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2025,
+      "doy": 183,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 184,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 185,
+      "actual": 0.0,
+      "predicted": 0.03263471250573165
+    },
+    {
+      "year": 2025,
+      "doy": 186,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 187,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 188,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 189,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2025,
+      "doy": 190,
+      "actual": 0.0,
+      "predicted": 0.03263471250573165
+    },
+    {
+      "year": 2025,
+      "doy": 191,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2025,
+      "doy": 192,
+      "actual": 0.0,
+      "predicted": 0.03263471250573165
+    },
+    {
+      "year": 2025,
+      "doy": 193,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 194,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 195,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 196,
+      "actual": 0.0,
+      "predicted": 0.03187318897887393
+    },
+    {
+      "year": 2025,
+      "doy": 197,
+      "actual": 0.0,
+      "predicted": 0.05895480142689263
+    },
+    {
+      "year": 2025,
+      "doy": 198,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2025,
+      "doy": 199,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 200,
+      "actual": 0.0,
+      "predicted": 0.015733928843827117
+    },
+    {
+      "year": 2025,
+      "doy": 201,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2025,
+      "doy": 202,
+      "actual": 0.0,
+      "predicted": 0.06666732560653515
+    },
+    {
+      "year": 2025,
+      "doy": 203,
+      "actual": 0.0,
+      "predicted": 0.027668554488948144
+    },
+    {
+      "year": 2025,
+      "doy": 204,
+      "actual": 0.0,
+      "predicted": 0.02882291248290539
+    },
+    {
+      "year": 2025,
+      "doy": 205,
+      "actual": 0.0,
+      "predicted": 0.08863352947937826
+    },
+    {
+      "year": 2025,
+      "doy": 206,
+      "actual": 0.76,
+      "predicted": 1.1910170407127123
+    },
+    {
+      "year": 2025,
+      "doy": 207,
+      "actual": 0.0,
+      "predicted": 0.02882291248290539
+    },
+    {
+      "year": 2025,
+      "doy": 208,
+      "actual": 0.0,
+      "predicted": 0.01688828683778436
+    },
+    {
+      "year": 2025,
+      "doy": 209,
+      "actual": 0.0,
+      "predicted": 0.47569395611057086
+    },
+    {
+      "year": 2025,
+      "doy": 210,
+      "actual": 0.0,
+      "predicted": 0.02882291248290539
+    },
+    {
+      "year": 2025,
+      "doy": 211,
+      "actual": 0.0,
+      "predicted": 0.02882291248290539
+    },
+    {
+      "year": 2025,
+      "doy": 212,
+      "actual": 0.0,
+      "predicted": 0.02882291248290539
+    },
+    {
+      "year": 2025,
+      "doy": 213,
+      "actual": 0.0,
+      "predicted": 0.02882291248290539
+    },
+    {
+      "year": 2025,
+      "doy": 214,
+      "actual": 0.0,
+      "predicted": 0.02882291248290539
+    },
+    {
+      "year": 2025,
+      "doy": 215,
+      "actual": 0.0,
+      "predicted": 0.01688828683778436
+    },
+    {
+      "year": 2025,
+      "doy": 216,
+      "actual": 0.0,
+      "predicted": 0.01688828683778436
+    },
+    {
+      "year": 2025,
+      "doy": 217,
+      "actual": 0.0,
+      "predicted": 0.010208312175314373
+    },
+    {
+      "year": 2025,
+      "doy": 218,
+      "actual": 0.0,
+      "predicted": 0.9271461912213047
+    },
+    {
+      "year": 2025,
+      "doy": 219,
+      "actual": 0.0,
+      "predicted": 0.4924307062591972
+    },
+    {
+      "year": 2025,
+      "doy": 220,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 221,
+      "actual": 0.0,
+      "predicted": 0.02882291248290539
+    },
+    {
+      "year": 2025,
+      "doy": 222,
+      "actual": 0.0,
+      "predicted": 0.02896337199954671
+    },
+    {
+      "year": 2025,
+      "doy": 223,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 224,
+      "actual": 0.0,
+      "predicted": 0.01324457263134546
+    },
+    {
+      "year": 2025,
+      "doy": 225,
+      "actual": 0.0,
+      "predicted": 0.010208312175314373
+    },
+    {
+      "year": 2025,
+      "doy": 226,
+      "actual": 0.0,
+      "predicted": 0.010348771691955692
+    },
+    {
+      "year": 2025,
+      "doy": 227,
+      "actual": 0.0,
+      "predicted": 0.010348771691955692
+    },
+    {
+      "year": 2025,
+      "doy": 228,
+      "actual": 0.0,
+      "predicted": 0.005509022937231453
+    },
+    {
+      "year": 2025,
+      "doy": 229,
+      "actual": 0.0,
+      "predicted": 0.010348771691955692
+    },
+    {
+      "year": 2025,
+      "doy": 230,
+      "actual": 0.0,
+      "predicted": 0.010348771691955692
+    },
+    {
+      "year": 2025,
+      "doy": 231,
+      "actual": 0.0,
+      "predicted": 0.010348771691955692
+    },
+    {
+      "year": 2025,
+      "doy": 232,
+      "actual": 0.0,
+      "predicted": 0.010348771691955692
+    },
+    {
+      "year": 2025,
+      "doy": 233,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 234,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 235,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 236,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 237,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 238,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 239,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 240,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 241,
+      "actual": 0.0,
+      "predicted": 0.002489922584004985
+    },
+    {
+      "year": 2025,
+      "doy": 242,
+      "actual": 0.0,
+      "predicted": 0.002489922584004985
+    },
+    {
+      "year": 2025,
+      "doy": 243,
+      "actual": 0.0,
+      "predicted": 0.002489922584004985
+    },
+    {
+      "year": 2025,
+      "doy": 244,
+      "actual": 0.0,
+      "predicted": 0.002489922584004985
+    },
+    {
+      "year": 2025,
+      "doy": 245,
+      "actual": 0.0,
+      "predicted": 0.002489922584004985
+    },
+    {
+      "year": 2025,
+      "doy": 246,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 247,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 248,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 249,
+      "actual": 0.0,
+      "predicted": 0.0035257419974683356
+    },
+    {
+      "year": 2025,
+      "doy": 250,
+      "actual": 0.0,
+      "predicted": 0.0035257419974683356
+    },
+    {
+      "year": 2025,
+      "doy": 251,
+      "actual": 6.67,
+      "predicted": 0.5295221148805976
+    },
+    {
+      "year": 2025,
+      "doy": 252,
+      "actual": 9.37,
+      "predicted": 4.84824274131284
+    },
+    {
+      "year": 2025,
+      "doy": 253,
+      "actual": 0.0,
+      "predicted": 0.05837856081391721
+    },
+    {
+      "year": 2025,
+      "doy": 254,
+      "actual": 0.0,
+      "predicted": 0.03500038357560115
+    },
+    {
+      "year": 2025,
+      "doy": 255,
+      "actual": 0.0,
+      "predicted": 0.03500038357560115
+    },
+    {
+      "year": 2025,
+      "doy": 256,
+      "actual": 0.0,
+      "predicted": 0.01638578326801012
+    },
+    {
+      "year": 2025,
+      "doy": 257,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 258,
+      "actual": 0.0,
+      "predicted": 0.04846831217540591
+    },
+    {
+      "year": 2025,
+      "doy": 259,
+      "actual": 0.0,
+      "predicted": 0.014422768501210534
+    },
+    {
+      "year": 2025,
+      "doy": 260,
+      "actual": 0.0,
+      "predicted": 0.07575837741277028
+    },
+    {
+      "year": 2025,
+      "doy": 261,
+      "actual": 0.0,
+      "predicted": 0.18166553667847785
+    },
+    {
+      "year": 2025,
+      "doy": 262,
+      "actual": 1.82,
+      "predicted": 0.7738900282068246
+    },
+    {
+      "year": 2025,
+      "doy": 263,
+      "actual": 0.36,
+      "predicted": 0.37030664105043054
+    },
+    {
+      "year": 2025,
+      "doy": 264,
+      "actual": 0.0,
+      "predicted": 0.07391784183950838
+    },
+    {
+      "year": 2025,
+      "doy": 265,
+      "actual": 0.0,
+      "predicted": 0.055303241531917346
+    },
+    {
+      "year": 2025,
+      "doy": 266,
+      "actual": 0.0,
+      "predicted": 0.046934583107010125
+    },
+    {
+      "year": 2025,
+      "doy": 267,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 268,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 269,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 270,
+      "actual": 0.0,
+      "predicted": 0.010954440412998237
+    },
+    {
+      "year": 2025,
+      "doy": 271,
+      "actual": 0.0,
+      "predicted": 0.010954440412998237
+    },
+    {
+      "year": 2025,
+      "doy": 272,
+      "actual": 0.0,
+      "predicted": 0.11619764474402434
+    },
+    {
+      "year": 2025,
+      "doy": 273,
+      "actual": 0.0,
+      "predicted": 0.09489385288123918
+    },
+    {
+      "year": 2025,
+      "doy": 274,
+      "actual": 0.0,
+      "predicted": 0.04856408317318935
+    },
+    {
+      "year": 2025,
+      "doy": 275,
+      "actual": 0.0,
+      "predicted": 0.04856408317318935
+    },
+    {
+      "year": 2025,
+      "doy": 276,
+      "actual": 0.0,
+      "predicted": 0.08634348058006978
+    },
+    {
+      "year": 2025,
+      "doy": 277,
+      "actual": 0.0,
+      "predicted": 0.04856408317318935
+    },
+    {
+      "year": 2025,
+      "doy": 278,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 279,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 280,
+      "actual": 0.0,
+      "predicted": 0.04856408317318935
+    },
+    {
+      "year": 2025,
+      "doy": 281,
+      "actual": 0.0,
+      "predicted": 0.11178528968458096
+    },
+    {
+      "year": 2025,
+      "doy": 282,
+      "actual": 0.16,
+      "predicted": 0.25230604267545864
+    },
+    {
+      "year": 2025,
+      "doy": 283,
+      "actual": 4.1,
+      "predicted": 2.0116831945903635
+    },
+    {
+      "year": 2025,
+      "doy": 284,
+      "actual": 5.38,
+      "predicted": 5.863325349622222
+    },
+    {
+      "year": 2025,
+      "doy": 285,
+      "actual": 3.65,
+      "predicted": 3.198266711321987
+    },
+    {
+      "year": 2025,
+      "doy": 286,
+      "actual": 0.61,
+      "predicted": 1.2468176938778004
+    },
+    {
+      "year": 2025,
+      "doy": 287,
+      "actual": 0.77,
+      "predicted": 0.4270113257447202
+    },
+    {
+      "year": 2025,
+      "doy": 288,
+      "actual": 0.0,
+      "predicted": 0.020045394682157946
+    },
+    {
+      "year": 2025,
+      "doy": 289,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2025,
+      "doy": 290,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2025,
+      "doy": 291,
+      "actual": 0.0,
+      "predicted": 0.007059381453853161
+    },
+    {
+      "year": 2025,
+      "doy": 292,
+      "actual": 0.0,
+      "predicted": 0.004023120997822084
+    },
+    {
+      "year": 2025,
+      "doy": 293,
+      "actual": 0.0,
+      "predicted": 0.27900097126007783
+    },
+    {
+      "year": 2025,
+      "doy": 294,
+      "actual": 0.0,
+      "predicted": 0.22455145670855683
+    },
+    {
+      "year": 2025,
+      "doy": 295,
+      "actual": 0.01,
+      "predicted": 1.4289069828498433
+    },
+    {
+      "year": 2025,
+      "doy": 296,
+      "actual": 0.01,
+      "predicted": 0.20060856763866022
+    },
+    {
+      "year": 2025,
+      "doy": 297,
+      "actual": 0.01,
+      "predicted": 0.21213544775251947
+    },
+    {
+      "year": 2025,
+      "doy": 298,
+      "actual": 0.55,
+      "predicted": 0.5528391598122162
+    },
+    {
+      "year": 2025,
+      "doy": 299,
+      "actual": 0.92,
+      "predicted": 0.8038832557516465
+    },
+    {
+      "year": 2025,
+      "doy": 300,
+      "actual": 0.41,
+      "predicted": 0.6158223662757442
+    },
+    {
+      "year": 2025,
+      "doy": 301,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 302,
+      "actual": 0.0,
+      "predicted": 0.03142439687439156
+    },
+    {
+      "year": 2025,
+      "doy": 303,
+      "actual": 0.0,
+      "predicted": 0.0434994820361539
+    },
+    {
+      "year": 2025,
+      "doy": 304,
+      "actual": 0.0,
+      "predicted": 0.04653574249218498
+    },
+    {
+      "year": 2025,
+      "doy": 305,
+      "actual": 0.0,
+      "predicted": 0.09491976120294712
+    },
+    {
+      "year": 2025,
+      "doy": 306,
+      "actual": 17.68,
+      "predicted": 2.1777394025354884
+    },
+    {
+      "year": 2025,
+      "doy": 307,
+      "actual": 5.97,
+      "predicted": 0.5307400769633936
+    },
+    {
+      "year": 2025,
+      "doy": 308,
+      "actual": 0.0,
+      "predicted": 0.10646288346266408
+    },
+    {
+      "year": 2025,
+      "doy": 309,
+      "actual": 0.0,
+      "predicted": 0.08784828315507304
+    },
+    {
+      "year": 2025,
+      "doy": 310,
+      "actual": 0.0,
+      "predicted": 0.0434994820361539
+    },
+    {
+      "year": 2025,
+      "doy": 311,
+      "actual": 0.05,
+      "predicted": 0.1552785126678603
+    },
+    {
+      "year": 2025,
+      "doy": 312,
+      "actual": 1.43,
+      "predicted": 1.2112542641213249
+    },
+    {
+      "year": 2025,
+      "doy": 313,
+      "actual": 0.0,
+      "predicted": 0.2357162679875113
+    },
+    {
+      "year": 2025,
+      "doy": 314,
+      "actual": 0.0,
+      "predicted": 0.059521755720489775
+    },
+    {
+      "year": 2025,
+      "doy": 315,
+      "actual": 0.0,
+      "predicted": 0.15060448445325836
+    },
+    {
+      "year": 2025,
+      "doy": 316,
+      "actual": 0.0,
+      "predicted": 0.0434994820361539
+    },
+    {
+      "year": 2025,
+      "doy": 317,
+      "actual": 0.0,
+      "predicted": 0.2023757244306433
+    },
+    {
+      "year": 2025,
+      "doy": 318,
+      "actual": 0.01,
+      "predicted": 0.5961161218097493
+    },
+    {
+      "year": 2025,
+      "doy": 319,
+      "actual": 0.66,
+      "predicted": 2.4200230054019554
+    },
+    {
+      "year": 2025,
+      "doy": 320,
+      "actual": 0.0,
+      "predicted": 0.45760390264196055
+    },
+    {
+      "year": 2025,
+      "doy": 321,
+      "actual": 0.0,
+      "predicted": 0.03883465135364404
+    },
+    {
+      "year": 2025,
+      "doy": 322,
+      "actual": 0.0,
+      "predicted": 0.03883465135364404
+    },
+    {
+      "year": 2025,
+      "doy": 323,
+      "actual": 0.0,
+      "predicted": 0.04187091180967513
+    },
+    {
+      "year": 2025,
+      "doy": 324,
+      "actual": 0.0,
+      "predicted": 0.03883465135364404
+    },
+    {
+      "year": 2025,
+      "doy": 325,
+      "actual": 0.0,
+      "predicted": 0.03320296535500265
+    },
+    {
+      "year": 2025,
+      "doy": 326,
+      "actual": 0.0,
+      "predicted": 0.584053501805091
+    },
+    {
+      "year": 2025,
+      "doy": 327,
+      "actual": 0.0,
+      "predicted": 1.1251348640993268
+    },
+    {
+      "year": 2025,
+      "doy": 328,
+      "actual": 0.08,
+      "predicted": 1.1427827042035439
+    },
+    {
+      "year": 2025,
+      "doy": 329,
+      "actual": 5.93,
+      "predicted": 3.6612548684600057
+    },
+    {
+      "year": 2025,
+      "doy": 330,
+      "actual": 1.84,
+      "predicted": 3.793506273352446
+    },
+    {
+      "year": 2025,
+      "doy": 331,
+      "actual": 6.67,
+      "predicted": 5.479084746845165
+    },
+    {
+      "year": 2025,
+      "doy": 332,
+      "actual": 11.2,
+      "predicted": 8.310631095244771
+    },
+    {
+      "year": 2025,
+      "doy": 333,
+      "actual": 0.0,
+      "predicted": 2.021169926364172
+    },
+    {
+      "year": 2025,
+      "doy": 334,
+      "actual": 0.0,
+      "predicted": 0.07194032554005958
+    },
+    {
+      "year": 2025,
+      "doy": 335,
+      "actual": 0.0,
+      "predicted": 0.003701697804626077
+    },
+    {
+      "year": 2025,
+      "doy": 336,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 337,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 338,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 339,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 340,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 341,
+      "actual": 0.0,
+      "predicted": 0.1751864102584323
+    },
+    {
+      "year": 2025,
+      "doy": 342,
+      "actual": 0.0,
+      "predicted": 0.04046466073068063
+    },
+    {
+      "year": 2025,
+      "doy": 343,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 344,
+      "actual": 0.0,
+      "predicted": 0.07418683419703168
+    },
+    {
+      "year": 2025,
+      "doy": 345,
+      "actual": 0.0,
+      "predicted": 0.03196804916116208
+    },
+    {
+      "year": 2025,
+      "doy": 346,
+      "actual": 0.02,
+      "predicted": 0.08475328577155247
+    },
+    {
+      "year": 2025,
+      "doy": 347,
+      "actual": 0.49,
+      "predicted": 0.18801946766714625
+    },
+    {
+      "year": 2025,
+      "doy": 348,
+      "actual": 0.02,
+      "predicted": 0.5678098351232294
+    },
+    {
+      "year": 2025,
+      "doy": 349,
+      "actual": 0.0,
+      "predicted": 0.04046466073068063
+    },
+    {
+      "year": 2025,
+      "doy": 350,
+      "actual": 0.0,
+      "predicted": 0.032220386295657474
+    },
+    {
+      "year": 2025,
+      "doy": 351,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 352,
+      "actual": 0.09,
+      "predicted": 0.5838120017519554
+    },
+    {
+      "year": 2025,
+      "doy": 353,
+      "actual": 0.01,
+      "predicted": 1.6996036904841518
+    },
+    {
+      "year": 2025,
+      "doy": 354,
+      "actual": 1.72,
+      "predicted": 1.2288621734121765
+    },
+    {
+      "year": 2025,
+      "doy": 355,
+      "actual": 1.66,
+      "predicted": 3.041310760239745
+    },
+    {
+      "year": 2025,
+      "doy": 356,
+      "actual": 0.0,
+      "predicted": 0.40100357538752834
+    },
+    {
+      "year": 2025,
+      "doy": 357,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 358,
+      "actual": 0.06,
+      "predicted": 0.032231576194055214
+    },
+    {
+      "year": 2025,
+      "doy": 359,
+      "actual": 0.14,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 360,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 361,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 362,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 363,
+      "actual": 0.0,
+      "predicted": 0.0
+    },
+    {
+      "year": 2025,
+      "doy": 364,
+      "actual": 0.0,
+      "predicted": 0.6352440590748166
+    },
+    {
+      "year": 2025,
+      "doy": 365,
+      "actual": 0.05,
+      "predicted": 0.5501721125487744
+    }
+  ],
+  "graphs": [
+    "static/graph1.png",
+    "static/graph2.png",
+    "static/graph3.png"
+  ],
+  "timestamp": "2026-06-25T06:23:57.814292Z",
+  "message": "Results not available. Run training.",
+  "sampled_years": [
+    2022,
+    2025,
+    2023
+  ]
+}
